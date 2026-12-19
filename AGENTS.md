@@ -19,4 +19,3 @@ Never treat anomaly scores as probabilities of exotic physics. Preserve source p
 - Include exactly one Co-authored-by trailer per contributing model/platform pair, preserving human trailers. Format: Co-authored-by: MODEL NAME/VERSION (AGENT PLATFORM) <COAUTHOR EMAIL>. Use unknown for unavailable model details and agent@example.invalid when no configured email exists. Do not duplicate automatically generated trailers.
 - All repository documents are public; never commit secrets or confidential data.
 
-Adapted from https://github.com/Significant-Gravitas/AutoGPT/blob/master/AGENTS.md and its nested guides. The instruction-maintenance loop above is a GRID-specific extension. AutoGPT-specific Linear, product, and frontend conventions do not apply here.
