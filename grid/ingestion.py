@@ -10,9 +10,9 @@ def goes_xrs_url(day: date, satellite: int = 16) -> str:
         raise ValueError("Unsupported GOES-R satellite")
     stamp = day.strftime("%Y%m%d")
     return (
-        "https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/"
-        f"science/xrs/goes{satellite}/xrsf-l2-avg1m_science/"
-        f"{day:%Y/%m}/sci_xrsf-l2-avg1m_g{satellite}_d{stamp}_v2-2-0.nc"
+        "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/"
+        f"goes{satellite}/l2/data/xrsf-l2-avg1m_science/"
+        f"{day:%Y/%m}/sci_xrsf-l2-avg1m_g{satellite}_d{stamp}_v2-2-2.nc"
     )
 
 def download(url: str, destination: Path) -> dict:

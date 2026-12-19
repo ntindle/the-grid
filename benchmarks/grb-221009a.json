@@ -1,0 +1,86 @@
+{
+  "reference_utc": "2022-10-09T13:16:59.990Z",
+  "reference_source": "https://gcn.nasa.gov/circulars/32642",
+  "status": "retrospective descriptive replay, not blind and not calibrated",
+  "artifacts": {
+    "fermi": {
+      "url": "https://nasa-heasarc.s3.amazonaws.com/fermi/data/gbm/triggers/2022/bn221009553/current/glg_ctime_n4_bn221009553_v00.pha",
+      "canonical": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2022/bn221009553/current/glg_ctime_n4_bn221009553_v00.pha",
+      "bytes": 596160,
+      "sha256": "0c7bca9a610c03a4dd92ea1f1bc7ada5c15d17cc0c2be7a99bd30c51a4d4c8bd",
+      "role": "direct gamma observation",
+      "channel_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "filename": "glg_ctime_n4_bn221009553_v00.pha"
+    },
+    "goes": {
+      "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221009_v2-2-2.nc",
+      "bytes": 300296,
+      "sha256": "a923a8c8ab94ab07c182e448fbca426f5c728042a5c254b7bc574ffa5d136ff3",
+      "role": "solar background context",
+      "filename": "goes16-20221009.nc"
+    },
+    "stix": {
+      "url": "https://soar.esac.esa.int/soar-sl-tap/data?retrieval_type=PRODUCT&data_item_id=solo_L1_stix-ql-lightcurve_20221009&product_type=SCIENCE",
+      "tar_member": "science/stix/L1/2022/solo_L1_stix-ql-lightcurve_20221009_V02.fits",
+      "bytes": 1742400,
+      "sha256": "279f0c0ac4cd53f3fb1e46acf89f4abd1ddba319c81d55f01090db774f283aa6",
+      "role": "independent X-ray observation",
+      "ephemeris": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27-144%27&CENTER=%27500%40399%27&EPHEM_TYPE=%27VECTORS%27&REF_PLANE=%27FRAME%27&REF_SYSTEM=%27ICRF%27&VEC_TABLE=%271%27&VEC_CORR=%27NONE%27&OUT_UNITS=%27KM-S%27&CSV_FORMAT=%27YES%27&TIME_TYPE=%27TDB%27&TLIST=%272459862.0542727993%27",
+      "earth_to_spacecraft_icrf_km": [
+        -165783577.6942866,
+        -72446475.25954312,
+        -34745087.29723915
+      ],
+      "source_direction_icrf_ra_dec_deg": [
+        288.2643,
+        19.7712
+      ],
+      "direction_source": "https://gcn.nasa.gov/circulars/32632",
+      "filename": "solo_L1_stix-ql-lightcurve_20221009_V02.fits",
+      "channel_ids": [
+        4
+      ]
+    },
+    "algiers": {
+      "url": "https://data.mendeley.com/public-api/zip/82bmr5shtv/download/2",
+      "citation": "https://doi.org/10.17632/82bmr5shtv.2",
+      "zip_member": "VLFData/GRB221009A data/AL221009115631DHO_000A.mat",
+      "filename": "AL221009115631DHO_000A.mat",
+      "bytes": 93904,
+      "sha256": "fb9fe298e8215c6083ac37a4137fce95d28b42531331d21e606271d74f33a31a",
+      "role": "terrestrial VLF receiver path; no matched control days",
+      "license": "CC BY 4.0"
+    }
+  },
+  "windows_utc": {
+    "pretrigger": [
+      "2022-10-09T13:15:00Z",
+      "2022-10-09T13:16:50Z"
+    ],
+    "prompt": [
+      "2022-10-09T13:16:55Z",
+      "2022-10-09T13:18:00Z"
+    ],
+    "goes_context": [
+      "2022-10-09T13:15:00Z",
+      "2022-10-09T14:00:00Z"
+    ],
+    "main_emission": [
+      "2022-10-09T13:20:30Z",
+      "2022-10-09T13:25:00Z"
+    ],
+    "ground_response": [
+      "2022-10-09T13:17:00Z",
+      "2022-10-09T13:30:00Z"
+    ],
+    "ground_baseline": [
+      "2022-10-09T13:05:00Z",
+      "2022-10-09T13:15:00Z"
+    ]
+  }
+}

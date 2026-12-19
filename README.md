@@ -22,3 +22,5 @@ Python 3.11+. Install with `pip install -e .`, run `python -m grid.demo`, and te
 - GNOME: https://arxiv.org/abs/2102.13379
 
 Synthetic demonstrations are not real detections. Registry and bibliography require auditing.
+
+See the [historical benchmark and archive checks](docs/grb-221009a.md) for reproducible observational work. Install optional archive readers with `pip install -e ".[archives]"`.
