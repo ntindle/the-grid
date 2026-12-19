@@ -19,3 +19,13 @@ Never treat anomaly scores as probabilities of exotic physics. Preserve source p
 - Include exactly one Co-authored-by trailer per contributing model/platform pair, preserving human trailers. Format: Co-authored-by: MODEL NAME/VERSION (AGENT PLATFORM) <COAUTHOR EMAIL>. Use unknown for unavailable model details and agent@example.invalid when no configured email exists. Do not duplicate automatically generated trailers.
 - All repository documents are public; never commit secrets or confidential data.
 
+
+## Repository structure and documentation
+
+- `grid/`: scientific ingestion, normalization, modeling and search implementation.
+- `tests/`: unit and end-to-end regression tests.
+- `.github/workflows/`: automated validation and operational workflows.
+- `monitors.csv`: canonical candidate monitoring registry.
+- `docs/`: durable mission, architecture, research, monitor references, operations and experimental results. Read `docs/AGENTS.md` before adding or editing documentation.
+
+Never commit point-in-time plans, progress snapshots or temporary handoff documents. Track transient work in GitHub issues and PRs; keep repository documentation current and durable.
