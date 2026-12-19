@@ -21,3 +21,5 @@ Create directories as needed; do not create empty placeholder documents. Link re
 - Keep instructions for agents in the nearest applicable AGENTS.md, not scattered through reference documents.
 - Before completing a change, verify affected documentation and links. Never claim tests, observations or capabilities that have not been verified.
 - All documentation is public. Never include secrets, confidential material or restricted raw data.
+
+Keep speculative sensing proposals in docs/research/ and source qualification references in docs/monitors/. Link them from goal.md when they extend the enduring mission. Maintain explicit evidence and access status; do not confuse a candidate with an operational sensor.
