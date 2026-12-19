@@ -30,3 +30,7 @@ Never treat anomaly scores as probabilities of exotic physics. Preserve source p
 - `docs/`: durable mission, architecture, research, monitor references, operations and experimental results. Read `docs/AGENTS.md` before adding or editing documentation.
 
 Never commit point-in-time plans, progress snapshots or temporary handoff documents. Track transient work in GitHub issues and PRs; keep repository documentation current and durable.
+
+## Sensor discovery and research
+
+Read docs/research/sensor-discovery.md and docs/research/opportunistic-sensing.md when proposing new sensors or detection methods. Maintain the canonical monitor inventory and explicit dependency relationships. Distinguish speculative candidates from verified integrations; prioritize privacy-preserving aggregate or consented data. Never infer independence from sensor count alone.
