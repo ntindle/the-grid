@@ -23,3 +23,5 @@ Create directories as needed; do not create empty placeholder documents. Link re
 - All documentation is public. Never include secrets, confidential material or restricted raw data.
 
 Keep speculative sensing proposals in docs/research/ and source qualification references in docs/monitors/. Link them from goal.md when they extend the enduring mission. Maintain explicit evidence and access status; do not confuse a candidate with an operational sensor.
+
+Maintain research/benchmark-events.csv and monitors/archive-candidates.csv as durable candidate catalogs. Record provenance, verification status and coverage as evidence becomes available; do not present date anchors as precise event times. Keep the root monitors.csv canonical for monitor inventory. Follow research/literature-driven-discovery.md for evidence extraction and archive qualification.
