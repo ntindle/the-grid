@@ -1,2 +1,22 @@
 # Research rules
 Never treat anomaly scores as probabilities of exotic physics. Preserve source provenance, time standards, units, quality masks and instrument dependencies. Never silently impute missing observations. Separate discovery and validation. Calibrate the full search including all adaptive choices. Start with known-event replay and negative controls. Monitor registry entries are unverified candidates, not independent instruments. Do not claim real detections from synthetic tests.
+
+## Maintaining agent instructions
+
+- Read this file, docs/goal.md, and applicable nested AGENTS.md files before working. More specific directory guidance supplements the root rules.
+- Keep root instructions concise and repository-wide. Put subsystem-specific rules in the nearest relevant directory's AGENTS.md; link detailed reference documents rather than duplicating them.
+- When a correction, recurring failure, newly established convention or architectural decision would help future agents, update the appropriate AGENTS.md in the same change. Record durable actionable rules, not session logs or speculative conclusions.
+- Check instructions against actual code, tests and CI; remove obsolete or contradictory guidance. Do not weaken scientific safeguards or bypass tests to make work pass.
+- Preserve user decisions and document unresolved questions in docs rather than silently inventing policy.
+- Before finishing a task, check whether instructions or documentation need updating.
+
+## Contribution workflow
+
+- Check existing GitHub issues, branches and PRs before starting overlapping work. Link relevant issues and avoid duplicating active work.
+- Keep changes focused. Run relevant tests and linters before committing; when execution is unavailable, disclose that and inspect CI when possible.
+- For complex changes, add end-to-end tests of observable inputs and outputs rather than internal implementation details.
+- Use scoped conventional commits and complete PR descriptions with changes, validation, limitations and models/platforms used.
+- Include exactly one Co-authored-by trailer per contributing model/platform pair, preserving human trailers. Format: Co-authored-by: MODEL NAME/VERSION (AGENT PLATFORM) <COAUTHOR EMAIL>. Use unknown for unavailable model details and agent@example.invalid when no configured email exists. Do not duplicate automatically generated trailers.
+- All repository documents are public; never commit secrets or confidential data.
+
+Adapted from https://github.com/Significant-Gravitas/AutoGPT/blob/master/AGENTS.md and its nested guides. The instruction-maintenance loop above is a GRID-specific extension. AutoGPT-specific Linear, product, and frontend conventions do not apply here.
