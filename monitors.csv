@@ -1,0 +1,82 @@
+domain,monitor
+Astronomy,Fermi GBM / LAT
+Astronomy,Swift BAT / XRT
+Astronomy,INTEGRAL
+Astronomy,Konus-Wind
+Astronomy,InterPlanetary Network
+Astronomy,GECAM
+Astronomy,Insight-HXMT
+Astronomy,MAXI
+Astronomy,NICER
+Astronomy,CHIME/FRB
+Astronomy,ASKAP
+Astronomy,LOFAR
+Astronomy,MeerKAT
+Astronomy,Gaia
+Astronomy,ZTF
+Astronomy,Rubin Observatory
+Astronomy,ATLAS
+Astronomy,TESS
+Astronomy,MAST / Hubble / Webb
+Astronomy,SIMBAD / VizieR
+Particles,IceCube
+Particles,Super-Kamiokande
+Particles,KM3NeT
+Particles,SNEWS
+Particles,Pierre Auger
+Particles,Telescope Array
+Particles,HAWC
+Particles,LHAASO
+Particles,NMDB
+Particles,Global Muon Detector Network
+Particles,AMS-02
+Particles,CALET
+Particles,CREDO
+Gravity,LIGO / Virgo / KAGRA
+Gravity,NANOGrav
+Gravity,European Pulsar Timing Array
+Gravity,International Pulsar Timing Array
+Gravity,IGETS
+Timing,International GNSS Service
+Timing,BIPM
+Timing,International Laser Ranging Service
+Timing,GNOME
+Atmosphere,INTERMAGNET
+Atmosphere,SuperMAG
+Atmosphere,SuperDARN
+Atmosphere,Madrigal
+Atmosphere,GIRO
+Atmosphere,GNSS TEC networks
+Atmosphere,WWLLN
+Atmosphere,Schumann resonance stations
+Atmosphere,NASA Earthdata
+Space,NOAA GOES
+Space,NASA CDAWeb
+Space,ACE
+Space,DSCOVR
+Space,Wind
+Space,STEREO
+Space,Parker Solar Probe
+Space,Solar Orbiter
+Space,MAVEN
+Space,Mars Odyssey HEND
+Space,Curiosity RAD
+Space,BepiColombo
+Space,Voyager
+Space,New Horizons
+Radio,e-CALLISTO
+Radio,WSPRnet
+Radio,Reverse Beacon Network
+Radio,SatNOGS
+Radio,Radio JOVE
+Terrestrial,CTBTO IMS
+Terrestrial,EarthScope / GSN
+Terrestrial,NASA CNEOS
+Terrestrial,Global Meteor Network
+Terrestrial,AllSky7
+Terrestrial,EPA RadNet
+Infrastructure,OpenSky Network
+Infrastructure,RIPE Atlas
+Infrastructure,Power grid monitoring
+Infrastructure,Submarine cable telemetry
+Infrastructure,Satellite anomaly reports
