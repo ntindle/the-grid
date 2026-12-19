@@ -1,0 +1,24 @@
+event,date_anchor,class,candidate_channels,status
+GRB 221009A,2022-10-09,gamma-ray burst,Fermi/Swift;ionosphere;VLF;GNSS,candidate
+SGR 1806-20 giant flare,2004-12-27,magnetar,gamma-ray;VLF;ionosphere,candidate
+SGR 1900+14 giant flare,1998-08-27,magnetar,gamma-ray;VLF,candidate
+GRB 130427A,2013-04-27,gamma-ray burst,gamma-ray;radio;ionosphere,candidate
+GW170817,2017-08-17,compact merger,GW;gamma-ray;optical;radio,candidate
+GW150914,2015-09-14,compact merger,GW;unrelated negative controls,candidate
+SN 1987A,1987-02-23,supernova,neutrinos;optical,candidate
+May 2024 storm,2024-05-10,geomagnetic storm,magnetic;GNSS;radio;grid;internet,candidate
+Halloween storms,2003-10-28,solar storm,magnetic;radio;GNSS;particles,candidate
+March 1989 storm,1989-03-13,geomagnetic storm,magnetic;grid;radio,candidate
+July 2012 CME,2012-07-23,solar storm off Earth,STEREO;Earth negative controls,candidate
+GLE 69,2005-01-20,solar particles,neutron monitors;space particles,candidate
+GLE 72,2017-09-10,solar particles,neutron monitors;space particles,candidate
+Hunga Tonga,2022-01-15,eruption,pressure;infrasound;TEC;ocean,candidate
+Chelyabinsk,2013-02-15,meteor,infrasound;seismic;optical,candidate
+Tunguska,1908-06-30,airburst,historical pressure;seismic,candidate
+Tohoku,2011-03-11,earthquake,seismic;GNSS;TEC;ocean,candidate
+Sumatra,2004-12-26,earthquake,seismic;ocean;GNSS,candidate
+Great American eclipse,2017-08-21,solar eclipse,irradiance;TEC;radio;temperature,candidate
+North American eclipse,2024-04-08,solar eclipse,irradiance;TEC;radio;temperature,candidate
+Miyake event,0774,cosmogenic isotope,tree rings;ice cores,candidate
+Miyake event,0993,cosmogenic isotope,tree rings;ice cores,candidate
+Carrington event,1859-09-01,solar storm,historical magnetograms;aurora reports,candidate
