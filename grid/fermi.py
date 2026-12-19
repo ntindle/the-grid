@@ -61,15 +61,21 @@ class FermiPHA:
         np.divide(total, self.exposure_s, where=self.good, out=rates)
         usable = self.stop_ns > self.start_ns
         timestamp = self.start_ns[usable] + (self.stop_ns[usable] - self.start_ns[usable]) // 2
+        order = np.argsort(timestamp, kind="stable")
+        timestamp = timestamp[order]
+        distinct = np.ones(len(timestamp), dtype=bool)
+        ties = np.diff(timestamp) == 0
+        distinct[1:] &= ~ties
+        distinct[:-1] &= ~ties
         return Series(
             "fermi-gbm:" + self.detector.lower() + ":" + self.product.lower()
             + ":ch" + ",".join(map(str, sorted(wanted))),
             "fermi-gbm",
             "counts/s (live time)",
             self.source,
-            timestamp,
-            rates[usable],
-            self.good[usable],
+            timestamp[distinct],
+            rates[usable][order][distinct],
+            self.good[usable][order][distinct],
         )
 
 
@@ -104,18 +110,29 @@ def read_fermi_pha(file, *, source):
         if (not len(start) or counts.shape != (len(start), len(ids))
                 or not len(ids) or len(np.unique(ids)) != len(ids)
                 or not np.all(np.isfinite(start) & np.isfinite(stop))
-                or np.any(stop < start) or np.any(np.diff(start) < 0)
-                or np.any(stop[:-1] - start[1:] > _BOUNDARY_TOLERANCE_S)
+                or np.any(stop < start)
                 or not np.all(np.isfinite(energy_lo) & np.isfinite(energy_hi))
                 or np.any(energy_lo >= energy_hi)
                 or not len(gti_start) or not np.all(np.isfinite(gti_start) & np.isfinite(gti_stop))
                 or np.any(gti_stop <= gti_start) or np.any(gti_stop[:-1] > gti_start[1:])):
             raise ValueError("Malformed GBM bin, channel, or GTI support")
 
+        # Daily archives can include a clock/backfill boundary with out-of-order
+        # or overlapping bins. Sort records, retain support, and mask ambiguity.
+        order = np.argsort(start, kind="stable")
+        start, stop, exposure, quality, counts = (
+            array[order] for array in (start, stop, exposure, quality, counts)
+        )
         duration = stop - start
         good = ((quality == 0) & (duration > 0) & np.isfinite(exposure)
                 & (exposure > 0) & (exposure <= duration + _BOUNDARY_TOLERANCE_S)
                 & np.all(np.isfinite(counts) & (counts >= 0), axis=1))
+        pos = np.flatnonzero(duration > 0)
+        left, right = start[pos], stop[pos]
+        prior_overlap = np.maximum.accumulate(right)[:-1] - left[1:] > _BOUNDARY_TOLERANCE_S
+        later_overlap = right[:-1] - left[1:] > _BOUNDARY_TOLERANCE_S
+        good[pos[1:][prior_overlap]] = False
+        good[pos[:-1][later_overlap]] = False
         which = np.searchsorted(gti_start, start + _BOUNDARY_TOLERANCE_S, side="right") - 1
         good &= (which >= 0) & (stop <= gti_stop[np.maximum(which, 0)] + _BOUNDARY_TOLERANCE_S)
 

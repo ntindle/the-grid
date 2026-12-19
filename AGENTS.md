@@ -13,6 +13,7 @@ Never treat anomaly scores as probabilities of exotic physics. Preserve source p
 ## Contribution workflow
 
 - Check existing GitHub issues, branches and PRs before starting overlapping work. Link relevant issues and avoid duplicating active work.
+- Commit routine changes directly after testing. Open a PR only when it helps run CI. Do not overwrite concurrent changes.
 - Keep changes focused. Run relevant tests and linters before committing; when execution is unavailable, disclose that and inspect CI when possible.
 - For complex changes, add end-to-end tests of observable inputs and outputs rather than internal implementation details.
 - Use scoped conventional commits and complete PR descriptions with changes, validation, limitations and models/platforms used.

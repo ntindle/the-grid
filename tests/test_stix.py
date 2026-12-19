@@ -11,7 +11,7 @@ except ImportError:
 from grid.stix import geocentric_offset_ns, read_stix_ql
 
 
-def make_stix_fits():
+def make_stix_fits(overlap=False):
     primary = fits.PrimaryHDU()
     for k, v in {
         "INSTRUME": "STIX", "LEVEL": "L1", "STYPE": 21, "SSTYPE": 6,
@@ -20,7 +20,7 @@ def make_stix_fits():
     }.items():
         primary.header[k] = v
     data = fits.BinTableHDU.from_columns([
-        fits.Column(name="time", format="J", unit="cs", array=[200, 600, 1400]),
+        fits.Column(name="time", format="J", unit="cs", array=[200, 590 if overlap else 600, 1400]),
         fits.Column(name="timedel", format="J", unit="cs", array=[400] * 3),
         fits.Column(name="counts", format="2D", unit="count", array=[[2, 6], [50, 60], [8, 0]]),
         fits.Column(name="counts_comp_err", format="2E", unit="count", array=[[1, 2]] * 3),
@@ -66,3 +66,8 @@ class TestStixQL(unittest.TestCase):
         np.testing.assert_allclose(obs.compression_error[0], [1, 2])
         with self.assertRaisesRegex(ValueError, "Unknown"):
             obs.series([3])
+
+    def test_packet_overlap_is_flagged_but_original_support_is_preserved(self):
+        obs = read_stix_ql(make_stix_fits(overlap=True), source="overlap fixture")
+        self.assertEqual(int(obs.stop_ns[0] - obs.start_ns[1]), 100_000_000)
+        np.testing.assert_array_equal(obs.series().good, [False, False, True])

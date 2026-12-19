@@ -116,10 +116,14 @@ def read_stix_ql(file, *, source):
         center = reference_ns + time_cs * 10_000_000
         half = duration_cs * 5_000_000
         start, stop = center - half, center + half
-        if np.any(stop[:-1] > start[1:]):
-            raise ValueError("Overlapping STIX quicklook bin support")
         good = ((rcr == 0)[:, None] & np.isfinite(counts) & (counts >= 0)
                 & np.isfinite(comp) & (comp >= 0))
+        # Packet boundaries can introduce a short overlap in archive data.
+        # Keep both original supports, but neither has an unambiguous count rate.
+        prior_overlap = np.maximum.accumulate(stop)[:-1] > start[1:]
+        later_overlap = stop[:-1] > start[1:]
+        good[1:][prior_overlap] = False
+        good[:-1][later_overlap] = False
         version = str(h["VERSION"]).strip()
 
     arrays = (center, start, stop, ids, lo, hi, counts, comp, rcr, index, good)

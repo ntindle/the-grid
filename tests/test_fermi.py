@@ -11,9 +11,12 @@ except ImportError:
 from grid.fermi import GRB_221009A_TRIGGER_MET, read_fermi_pha
 
 
-def _pha():
+def _pha(overlap=False):
     origin = GRB_221009A_TRIGGER_MET
     start = origin + np.array([0, 0, 218.5, 277.5, 508, 600, 700])
+    if overlap:
+        start[4] = start[3] + 0.25
+        start[3], start[4] = start[4], start[3]
     stop = start + 1
     stop[0] = start[0]
     primary = fits.PrimaryHDU()
@@ -63,3 +66,8 @@ class TestFermiPHA(unittest.TestCase):
         np.testing.assert_allclose(rate.values, [6, np.nan, 6, np.nan, np.nan, np.nan])
         with self.assertRaisesRegex(ValueError, "Unknown"):
             obs.series([2])
+
+    def test_clock_overlap_is_flagged_without_losing_unaffected_rows(self):
+        obs = read_fermi_pha(_pha(overlap=True), source="clock-overlap fixture")
+        np.testing.assert_array_equal(obs.good, [False, True, False, False, False, False, False])
+        self.assertTrue(np.all(np.diff(obs.series().time_ns) > 0))
