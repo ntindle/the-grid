@@ -1,0 +1,95 @@
+{
+  "status": "post hoc descriptive replay; no significance, matched null set, or localization",
+  "reference_utc": "2022-10-09T13:16:59.990Z",
+  "reference_source": "https://gcn.nasa.gov/circulars/32642",
+  "study": "https://doi.org/10.3847/2041-8213/accfa0",
+  "quality": "https://themis.igpp.ucla.edu/sst_flag.shtml",
+  "windows_utc": {
+    "baseline": [
+      "13:15:00",
+      "13:16:50"
+    ],
+    "main": [
+      "13:20:30",
+      "13:22:00"
+    ],
+    "secondary": [
+      "13:25:00",
+      "13:27:00"
+    ]
+  },
+  "products": [
+    {
+      "probe": "thb",
+      "date": "2022-10-08",
+      "role": "coverage check",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 48000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thb/l2/sst/2022/thb_l2_sst_20221008_v01.cdf",
+      "filename": "thb_l2_sst_20221008_v01.cdf",
+      "bytes": 739860,
+      "sha256": "50ccc5bb31ceb972d9c53ac8592cc668ce8eb0a2bedcd5783b2bdee34f390176"
+    },
+    {
+      "probe": "thb",
+      "date": "2022-10-09",
+      "role": "event",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 48000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thb/l2/sst/2022/thb_l2_sst_20221009_v01.cdf",
+      "filename": "thb_l2_sst_20221009_v01.cdf",
+      "bytes": 4832703,
+      "sha256": "c2bb9952435bd3fb1ca391d7b5b6057f704dc4054d95ad0cf9d1f8d3de6ab7fb"
+    },
+    {
+      "probe": "thb",
+      "date": "2022-10-10",
+      "role": "coverage check",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 48000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thb/l2/sst/2022/thb_l2_sst_20221010_v01.cdf",
+      "filename": "thb_l2_sst_20221010_v01.cdf",
+      "bytes": 2349313,
+      "sha256": "812d5769ce9a97b049ce7da4e98eca1adb1ec87eb53d9e82d5b3c1c48464bcf4"
+    },
+    {
+      "probe": "thc",
+      "date": "2022-10-08",
+      "role": "coverage check",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 52000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thc/l2/sst/2022/thc_l2_sst_20221008_v01.cdf",
+      "filename": "thc_l2_sst_20221008_v01.cdf",
+      "bytes": 3165224,
+      "sha256": "3d3c4898c1a90b84cd21b99eaa85d68d756f359c6138799d4dded1b5d06719c3"
+    },
+    {
+      "probe": "thc",
+      "date": "2022-10-09",
+      "role": "event",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 52000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thc/l2/sst/2022/thc_l2_sst_20221009_v01.cdf",
+      "filename": "thc_l2_sst_20221009_v01.cdf",
+      "bytes": 3905628,
+      "sha256": "b245ba2192dbcb84459273832bfa9b7d5a24885e1af1180a5c7f8c145ad99f96"
+    },
+    {
+      "probe": "thc",
+      "date": "2022-10-10",
+      "role": "coverage check",
+      "species": "ion",
+      "channel_index": 1,
+      "expected_energy_ev": 52000,
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/themis/thc/l2/sst/2022/thc_l2_sst_20221010_v01.cdf",
+      "filename": "thc_l2_sst_20221010_v01.cdf",
+      "bytes": 4172824,
+      "sha256": "b21c4811e328aa02427cd5d1e063a46054d0838789a79634c6ccd79d2037b6b1"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 event,date_anchor,class,candidate_channels,status
-GRB 221009A,2022-10-09,gamma-ray burst,Fermi/Swift;ionosphere;VLF;GNSS,candidate
+GRB 221009A,2022-10-09,gamma-ray burst,Fermi/Swift;STIX;ARTEMIS SST;ionosphere;VLF;GNSS,descriptive replays verified; calibrated controls pending
 SGR 1806-20 giant flare,2004-12-27,magnetar,gamma-ray;VLF;ionosphere,candidate
 SGR 1900+14 giant flare,1998-08-27,magnetar,gamma-ray;VLF,candidate
 GRB 130427A,2013-04-27,gamma-ray burst,gamma-ray;radio;ionosphere,candidate
