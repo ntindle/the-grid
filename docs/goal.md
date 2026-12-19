@@ -41,6 +41,7 @@ Model solar activity, space weather, weather, tides, instrument drift, orbital e
 - M0: installable package, reproducible synthetic injections, unit and integration tests passing in CI.
 - M1: verified historical ingestion from at least two genuinely distinct measurement domains, provenance and quality control, explicit time alignment.
 - M2: preregister a replay of GRB 221009A (2022-10-09), freeze search parameters before inspecting target data, use independent astronomical timestamps only for evaluation, compare against matched quiet and solar-event controls. Because the event is already known, this is a retrospective benchmark, not a truly blind discovery.
+- M2b: establish a multi-event historical recovery benchmark across independent physical event classes and unconventional archives, with held-out event recovery, baseline comparisons, false-alarm calibration and independently reproducible results. See [historical event recovery](research/historical-event-recovery.md).
 - M3: calibrated search across historical windows, directional reconstruction where cadence permits, candidate reports with alternative explanations and held-out validation.
 - M4: scheduled ingestion and search, health monitoring, reproducible public reports, expanding registry and prospective validation.
 
@@ -64,3 +65,7 @@ Continue implementation in small tested changes, inspect CI, prioritize real-dat
 ## Extended sensing research
 
 The GRID includes purpose-built scientific instruments, opportunistic physical measurements, indirect infrastructure effects and automated sensor discovery. See [opportunistic sensing](research/opportunistic-sensing.md), [sensor discovery and model-agnostic inference](research/sensor-discovery.md), and [additional monitoring candidates](monitors/expanded-candidates.md). These are potential research areas, not demonstrated detection capabilities.
+
+## Historical validation as a core research goal
+
+Work backwards from independently established physical events to discover which historical archives retain useful signatures, then recover held-out events without their labels. Prioritize archive-first discovery and publish reproducible benchmarks that quantify incremental value, sensitivity and false alarms. See [historical event recovery](research/historical-event-recovery.md).
