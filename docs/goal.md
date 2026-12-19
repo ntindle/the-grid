@@ -60,3 +60,7 @@ This is a starting bibliography, not an exhaustive novelty assessment. Audit cit
 ## Agent mandate
 
 Continue implementation in small tested changes, inspect CI, prioritize real-data benchmarks over dashboards, maintain this document and the registry, and report blockers and negative results. See [AGENTS.md](../AGENTS.md). Do not fabricate data, test results or scientific conclusions.
+
+## Extended sensing research
+
+The GRID includes purpose-built scientific instruments, opportunistic physical measurements, indirect infrastructure effects and automated sensor discovery. See [opportunistic sensing](research/opportunistic-sensing.md), [sensor discovery and model-agnostic inference](research/sensor-discovery.md), and [additional monitoring candidates](monitors/expanded-candidates.md). These are potential research areas, not demonstrated detection capabilities.
