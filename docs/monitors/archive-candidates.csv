@@ -1,0 +1,131 @@
+domain,archive,verification_status
+Radio and timing,RIPE Atlas ping/traceroute/NTP,candidate
+Radio and timing,PingER,candidate
+Radio and timing,CAIDA Skitter,candidate
+Radio and timing,CAIDA Ark,candidate
+Radio and timing,RouteViews,candidate
+Radio and timing,RIPE RIS,candidate
+Radio and timing,IGS RINEX,candidate
+Radio and timing,IGS clock products,candidate
+Radio and timing,BIPM clock comparisons,candidate
+Radio and timing,IVS VLBI,candidate
+Radio and timing,DORIS,candidate
+Radio and timing,ILRS,candidate
+Radio and timing,WSPRnet,candidate
+Radio and timing,Reverse Beacon Network,candidate
+Radio and timing,PSK Reporter,candidate
+Radio and timing,SuperSID,candidate
+Radio and timing,e-CALLISTO,candidate
+Radio and timing,SuperDARN,candidate
+Radio and timing,Madrigal,candidate
+Radio and timing,GIRO,candidate
+Radio and timing,LOFAR,candidate
+Radio and timing,NRAO archive,candidate
+Radio and timing,CHIME,candidate
+Radio and timing,SatNOGS,candidate
+Space and astronomy,NASA SPDF CDAWeb,candidate
+Space and astronomy,NASA PDS,candidate
+Space and astronomy,ESA Planetary Science Archive,candidate
+Space and astronomy,ESA Gaia archive,candidate
+Space and astronomy,MAST,candidate
+Space and astronomy,ESO archive,candidate
+Space and astronomy,HEASARC,candidate
+Space and astronomy,Fermi GBM,candidate
+Space and astronomy,Fermi LAT,candidate
+Space and astronomy,Swift,candidate
+Space and astronomy,INTEGRAL,candidate
+Space and astronomy,Konus-Wind,candidate
+Space and astronomy,MAXI,candidate
+Space and astronomy,NICER,candidate
+Space and astronomy,ZTF,candidate
+Space and astronomy,ATLAS,candidate
+Space and astronomy,AAVSO,candidate
+Space and astronomy,DASCH,candidate
+Space and astronomy,SDSS,candidate
+Space and astronomy,NASA Exoplanet Archive,candidate
+Space and astronomy,GOES XRS,candidate
+Space and astronomy,GOES particle data,candidate
+Space and astronomy,ACE,candidate
+Space and astronomy,DSCOVR,candidate
+Space and astronomy,Wind,candidate
+Space and astronomy,STEREO,candidate
+Space and astronomy,SOHO,candidate
+Space and astronomy,SDO,candidate
+Space and astronomy,Parker Solar Probe,candidate
+Space and astronomy,Solar Orbiter,candidate
+Space and astronomy,MAVEN,candidate
+Space and astronomy,Voyager,candidate
+Space and astronomy,Swarm,candidate
+Earth and atmosphere,NOAA NCEI NEXRAD Level II,candidate
+Earth and atmosphere,NOAA IGRA radiosondes,candidate
+Earth and atmosphere,NOAA ISD,candidate
+Earth and atmosphere,NOAA USCRN,candidate
+Earth and atmosphere,NASA Earthdata,candidate
+Earth and atmosphere,Landsat,candidate
+Earth and atmosphere,Sentinel,candidate
+Earth and atmosphere,MODIS,candidate
+Earth and atmosphere,VIIRS,candidate
+Earth and atmosphere,AERONET,candidate
+Earth and atmosphere,MPLNET,candidate
+Earth and atmosphere,ARM Data Center,candidate
+Earth and atmosphere,NCAR Research Data Archive,candidate
+Earth and atmosphere,INTERMAGNET,candidate
+Earth and atmosphere,SuperMAG,candidate
+Earth and atmosphere,World Data Center Kyoto,candidate
+Earth and atmosphere,EarthScope FDSN,candidate
+Earth and atmosphere,IGETS,candidate
+Earth and atmosphere,GRACE-FO,candidate
+Earth and atmosphere,Argo,candidate
+Earth and atmosphere,DART,candidate
+Earth and atmosphere,GLOSS,candidate
+Earth and atmosphere,OceanSITES,candidate
+Earth and atmosphere,Ocean Networks Canada,candidate
+Earth and atmosphere,OOI,candidate
+Earth and atmosphere,NOAA PMEL hydrophones,candidate
+Earth and atmosphere,CTBTO IMS,candidate
+Particles and laboratory,NMDB,candidate
+Particles and laboratory,IceCube open data,candidate
+Particles and laboratory,Pierre Auger open data,candidate
+Particles and laboratory,GWOSC,candidate
+Particles and laboratory,CERN Open Data,candidate
+Particles and laboratory,EXFOR,candidate
+Particles and laboratory,EMPIAR,candidate
+Particles and laboratory,SBGrid,candidate
+Particles and laboratory,Protein Data Bank,candidate
+Particles and laboratory,NOMAD,candidate
+Particles and laboratory,European XFEL,candidate
+Particles and laboratory,ESRF,candidate
+Particles and laboratory,Diamond Light Source,candidate
+Particles and laboratory,SLAC LCLS,candidate
+Particles and laboratory,GNOME,candidate
+Particles and laboratory,ADMX,candidate
+Particles and laboratory,XENONnT,candidate
+Particles and laboratory,LUX-ZEPLIN,candidate
+Particles and laboratory,CREDO,candidate
+Particles and laboratory,Safecast,candidate
+Particles and laboratory,EURDEP,candidate
+Particles and laboratory,EPA RadNet,candidate
+Indirect and historical,OpenSky,candidate
+Indirect and historical,AIS archives,candidate
+Indirect and historical,FNET GridEye,candidate
+Indirect and historical,ENTSO-E,candidate
+Indirect and historical,ERCOT,candidate
+Indirect and historical,IODA,candidate
+Indirect and historical,Cloudflare Radar,candidate
+Indirect and historical,GDELT,candidate
+Indirect and historical,Common Crawl,candidate
+Indirect and historical,Internet Archive,candidate
+Indirect and historical,Movebank,candidate
+Indirect and historical,MyShake,candidate
+Indirect and historical,PANGAEA,candidate
+Indirect and historical,NOAA paleoclimatology,candidate
+Indirect and historical,IntCal radiocarbon,candidate
+Indirect and historical,EarthChem,candidate
+Indirect and historical,Zenodo,candidate
+Indirect and historical,Dryad,candidate
+Indirect and historical,Figshare,candidate
+Indirect and historical,Dataverse,candidate
+Indirect and historical,OpenNeuro,candidate
+Indirect and historical,DANDI,candidate
+Indirect and historical,NCBI SRA,candidate
+Indirect and historical,ENA,candidate
