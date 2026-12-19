@@ -69,3 +69,7 @@ The GRID includes purpose-built scientific instruments, opportunistic physical m
 ## Historical validation as a core research goal
 
 Work backwards from independently established physical events to discover which historical archives retain useful signatures, then recover held-out events without their labels. Prioritize archive-first discovery and publish reproducible benchmarks that quantify incremental value, sensitivity and false alarms. See [historical event recovery](research/historical-event-recovery.md).
+
+## Literature-driven archive discovery
+
+Maintain a growing catalog of historical events and measurement archives. Use cited physical relationships to join event windows to plausible observables, prioritizing raw and correction telemetry, then validate with held-out recovery. See [literature-driven discovery](research/literature-driven-discovery.md). Spectral fusion is a research direction after source qualification, not a prerequisite for event-conditioned analysis.
