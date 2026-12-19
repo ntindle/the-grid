@@ -1,0 +1,2 @@
+# Research rules
+Never treat anomaly scores as probabilities of exotic physics. Preserve source provenance, time standards, units, quality masks and instrument dependencies. Never silently impute missing observations. Separate discovery and validation. Calibrate the full search including all adaptive choices. Start with known-event replay and negative controls. Monitor registry entries are unverified candidates, not independent instruments. Do not claim real detections from synthetic tests.
