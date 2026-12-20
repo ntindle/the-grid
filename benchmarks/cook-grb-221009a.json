@@ -1,0 +1,118 @@
+{
+  "window_utc": [
+    "12:30:00",
+    "14:30:00"
+  ],
+  "catalog": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/",
+  "products": [
+    {
+      "date": "2022-10-02",
+      "role": "solar_challenge",
+      "filename": "UT20221002_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221002/UT20221002_VLF_JCook.csv",
+      "bytes": 547097,
+      "sha256": "d32ec31ad16d76e25ab041a8d169dd63f467fe0928331d3a6212f51ad97a1059",
+      "catalog_xray_events_utc": [
+        {
+          "class": "M1.2",
+          "start": "13:52",
+          "peak": "14:05",
+          "end": "14:23"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-08",
+      "role": "comparison_candidate",
+      "filename": "UT20221008_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221008/UT20221008_VLF_JCook.csv",
+      "bytes": 521395,
+      "sha256": "b492f782ce1f9e977f99575faaf90a9a7553f2a79a0212a33e4fac8def14bfcb",
+      "catalog_xray_events_utc": []
+    },
+    {
+      "date": "2022-10-09",
+      "role": "event",
+      "filename": "UT20221009_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221009/UT20221009_VLF_JCook.csv",
+      "bytes": 544774,
+      "sha256": "9407de9fa38d74f09c605c434f2abed6a33c3a9ecd6d6e5a9ed4231d821e5c50",
+      "catalog_xray_events_utc": [
+        {
+          "class": "C3.9",
+          "start": "14:10",
+          "peak": "14:27",
+          "end": "14:56"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-10",
+      "role": "comparison_candidate",
+      "filename": "UT20221010_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221010/UT20221010_VLF_JCook.csv",
+      "bytes": 524790,
+      "sha256": "3aeff66d904614c6ebad7e4e59e21716a0c7dad0eb4a7fa9140c5e8d09465abd",
+      "catalog_xray_events_utc": []
+    },
+    {
+      "date": "2022-10-11",
+      "role": "solar_challenge",
+      "filename": "UT20221011_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221011/UT20221011_VLF_JCook.csv",
+      "bytes": 528821,
+      "sha256": "60ee410c05375c7b251547bee18d7661df691cf770ff7e8e3b17a1100db23610",
+      "catalog_xray_events_utc": [
+        {
+          "class": "C1.5",
+          "start": "12:45",
+          "peak": "12:54",
+          "end": "13:05"
+        }
+      ]
+    },
+    {
+      "date": "2022-10-14",
+      "role": "reserved_challenge",
+      "filename": "UT20221014_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221014/UT20221014_VLF_JCook.csv",
+      "bytes": 532932,
+      "sha256": "8d59fb9305a864d14aa638391c17d4e4f26db55d5e27d5c6a1386d18fa827834",
+      "catalog_xray_events_utc": []
+    },
+    {
+      "date": "2022-10-16",
+      "role": "comparison_candidate",
+      "filename": "UT20221016_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221016/UT20221016_VLF_JCook.csv",
+      "bytes": 548720,
+      "sha256": "1bcea1f09c5616f300e1f61b110e0bdc00cb9e0fbcc325115c53550947a091e3",
+      "catalog_xray_events_utc": []
+    },
+    {
+      "date": "2022-10-23",
+      "role": "comparison_candidate",
+      "filename": "UT20221023_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221023/UT20221023_VLF_JCook.csv",
+      "bytes": 535294,
+      "sha256": "8d5a7457173f55bf5fea0736ead4adaaa2973884bc8bd6555dc127e4d71726bc",
+      "catalog_xray_events_utc": []
+    },
+    {
+      "date": "2022-10-30",
+      "role": "solar_challenge",
+      "filename": "UT20221030_VLF_JCook.csv",
+      "url": "https://www.vlfdata.org/VLFdata/2022/2210/221030/UT20221030_VLF_JCook.csv",
+      "bytes": 572319,
+      "sha256": "308569dfe606f3f39712e0c07c091da0a4f0df272f5a13498ec23fb59864e2be",
+      "catalog_xray_events_utc": [
+        {
+          "class": "B8.2",
+          "start": "12:23",
+          "peak": "12:27",
+          "end": "12:31"
+        }
+      ]
+    }
+  ]
+}
