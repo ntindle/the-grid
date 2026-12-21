@@ -12,7 +12,7 @@ March 1989 storm,1989-03-13,geomagnetic storm,magnetic;grid;radio,candidate
 July 2012 CME,2012-07-23,solar storm off Earth,STEREO;Earth negative controls,candidate
 GLE 69,2005-01-20,solar particles,neutron monitors;space particles,candidate
 GLE 72,2017-09-10,solar particles,neutron monitors;space particles,candidate
-Hunga Tonga,2022-01-15,eruption,pressure;infrasound;TEC;ocean,candidate
+Hunga Tonga,2022-01-15,eruption,pressure;infrasound;TEC;ocean,two-site pressure audit; spatial benchmark pending
 Chelyabinsk,2013-02-15,meteor,infrasound;seismic;optical,candidate
 Tunguska,1908-06-30,airburst,historical pressure;seismic,candidate
 Tohoku,2011-03-11,earthquake,seismic;GNSS;TEC;ocean,candidate

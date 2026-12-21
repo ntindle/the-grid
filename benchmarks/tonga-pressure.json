@@ -1,0 +1,45 @@
+{
+  "products": {
+    "tonga": {
+      "filename": "tonga_bp.mseed",
+      "url": "https://raw.githubusercontent.com/aringler-usgs/tonga_paper/7337abf06353058ed6ba6b0a07fe9936fac314ff/tonga_bp.mseed",
+      "bytes": 24576,
+      "sha256": "36dbda00a8a9258cf26674ba7752f3314cc2ee063bb05be84170e5a34471a15a",
+      "trace": {
+        "seed_id": "...",
+        "step_s": 60,
+        "channel": "Nukuʻalofa_barometric_pressure",
+        "network": "Tonga local barometer",
+        "units": "hPa"
+      }
+    },
+    "fiji": {
+      "filename": "Tonga_2022-01-15_II.MSVF.00.LDI.mseed",
+      "url": "https://raw.githubusercontent.com/aringler-usgs/tonga_paper/7337abf06353058ed6ba6b0a07fe9936fac314ff/Tonga_2022-01-15_II.MSVF.00.LDI.mseed",
+      "bytes": 61440,
+      "sha256": "ec9e84da9ea4257b53999b1cedffd1347f6c28056056adb1d643244f14745f04",
+      "trace": {
+        "seed_id": "II.MSVF.00.LDI",
+        "step_s": 1,
+        "channel": "II.MSVF.00.LDI",
+        "network": "Global Seismographic Network",
+        "units": "counts"
+      }
+    }
+  },
+  "windows_utc": {
+    "pre_event_context": [
+      "2022-01-15T03:00:00Z",
+      "2022-01-15T04:00:00Z"
+    ],
+    "early_event_context": [
+      "2022-01-15T04:00:00Z",
+      "2022-01-15T06:00:00Z"
+    ]
+  },
+  "fiji_response": {
+    "filename": "fiji.xml",
+    "url": "https://service.earthscope.org/fdsnws/station/1/query?net=II&sta=MSVF&loc=00&cha=LDI&starttime=2022-01-15T00:00:00&endtime=2022-01-16T00:00:00&level=response",
+    "channel_sha256": "99b1953f62bf394fdc81827d960d035a5ed8ee983f2dc604c9f89baf8614fd8b"
+  }
+}
