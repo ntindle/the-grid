@@ -1,0 +1,100 @@
+{
+  "channel_labels": [
+    "DHO38 23.4",
+    "GQD 22.1",
+    "HWU 21.75",
+    "ICV 20.27",
+    "GBZ 19.6",
+    "HWU 18.3",
+    "JXN 16.4",
+    "FTA 16.8",
+    "NWC 19.8",
+    "FTA 20.9",
+    "NPM 21.4",
+    "HWU 22.6"
+  ],
+  "windows_utc": {
+    "same_hour": [
+      "12:30:00",
+      "14:30:00"
+    ],
+    "solar_challenge": [
+      "14:00:00",
+      "15:00:00"
+    ]
+  },
+  "products": [
+    {
+      "date": "2022-10-02",
+      "role": "solar_context",
+      "filename": "vlf_ok1dub_data_2022_10_02.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_02.csv",
+      "bytes": 1843218,
+      "sha256": "da07621a150aeb2c35621222241063f4dce1b0c8dc872be859eb477f9641c90f"
+    },
+    {
+      "date": "2022-10-08",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_08.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_08.csv",
+      "bytes": 1832334,
+      "sha256": "d824f48262820cce8c6c5717ce585fff7ed954d200d98ce49363eafe3c571e25"
+    },
+    {
+      "date": "2022-10-09",
+      "role": "event",
+      "filename": "vlf_ok1dub_data_2022_10_09.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_09.csv",
+      "bytes": 1816008,
+      "sha256": "a3cba8f721a118c1ed08b788a016d89239990051aed2f6e5f285b8bfc79934e4"
+    },
+    {
+      "date": "2022-10-10",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_10.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_10.csv",
+      "bytes": 1812822,
+      "sha256": "01a9566ff056f8ba69c637217a4845f01e1da4143fb2738387b8a4ebec93b953"
+    },
+    {
+      "date": "2022-10-11",
+      "role": "solar_context",
+      "filename": "vlf_ok1dub_data_2022_10_11.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_11.csv",
+      "bytes": 1805418,
+      "sha256": "6faf82ed9281a3245b451d50d95e79fa3bb93c3a80c9b36a0b9b2de8287cd1d2"
+    },
+    {
+      "date": "2022-10-14",
+      "role": "reserved_challenge",
+      "filename": "vlf_ok1dub_data_2022_10_14.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_14.csv",
+      "bytes": 1797929,
+      "sha256": "0e3f8f50d3e5c9626eb67c1154cbcc10b4a719d9614969f5f5c8823ae72c7745"
+    },
+    {
+      "date": "2022-10-16",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_16.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_16.csv",
+      "bytes": 1799763,
+      "sha256": "15124bc4863f286cc8cca834f76521f16952ccc85a7bf2ee7d918ecd316e7d32"
+    },
+    {
+      "date": "2022-10-23",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_23.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_23.csv",
+      "bytes": 1795949,
+      "sha256": "24e8f93ed2e847d444725cda99862f5414630b9a740cfc00bacf14f99f6c2fe8"
+    },
+    {
+      "date": "2022-10-30",
+      "role": "solar_context",
+      "filename": "vlf_ok1dub_data_2022_10_30.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_30.csv",
+      "bytes": 1800081,
+      "sha256": "4da53607e5c9189d2e6c9513507d3698db8a731e57a0a1f702a2c80aed433cc2"
+    }
+  ]
+}
