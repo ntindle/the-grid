@@ -43,7 +43,7 @@ Space and astronomy,AAVSO,candidate
 Space and astronomy,DASCH,candidate
 Space and astronomy,SDSS,candidate
 Space and astronomy,NASA Exoplanet Archive,candidate
-Space and astronomy,GOES XRS,candidate
+Space and astronomy,GOES XRS,12 pinned daily science products with primary and source exclusion quality context
 Space and astronomy,GOES particle data,candidate
 Space and astronomy,ACE,candidate
 Space and astronomy,DSCOVR,candidate
@@ -132,4 +132,6 @@ Indirect and historical,ENA,candidate
 Space particles,NASA SPDF THB/THC L2 SST,downloaded and decoded six version 01 daily CDFs; event THB passed QC; adjacent THB controls absent
 Ionosphere,VLF Data Store (John Cook Observatory),verified pinned CSV coverage at five-second cadence; transmitter mapping and physical QC unresolved
 Atmosphere,Ringler et al. Tonga and Fiji pressure MiniSEED,verified native data and exact Fiji response (Tonga 2022)
-Radio and timing,HILFO OK1DUB VLF daily CSV,nine pinned five-second candidate windows with native timestamp and header QC
+Radio and timing,HILFO OK1DUB VLF daily CSV,twelve pinned five-second candidate windows with native timestamp and header QC
+Geomagnetic,GFZ definitive Kp WDC,verified 2022 fixed-width archive; coarse context
+Geomagnetic,Kyoto provisional Dst,verified October 2022 hourly table; coarse context

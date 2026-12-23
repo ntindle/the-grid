@@ -12,3 +12,6 @@
 - A retrospective use of a published trigger time or sky position is not a
   blind reconstruction. Distinguish descriptive comparisons from a held-out
   full-search false-alarm calibration.
+- Preserve coarse environmental covariates (Kp, Dst and GOES averages) at
+  native support. Separate average QC from excluded-input and correction flags;
+  a catalog event or missing report is not by itself a path-specific veto.

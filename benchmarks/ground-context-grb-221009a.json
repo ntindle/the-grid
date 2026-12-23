@@ -1,0 +1,212 @@
+{
+  "window_utc": [
+    "12:30:00",
+    "14:30:00"
+  ],
+  "kp": {
+    "filename": "Kp_def2022.wdc",
+    "url": "https://datapub.gfz.de/download/10.5880.Kp.0001/Kp_definitive/Kp_def2022.wdc",
+    "bytes": 23581,
+    "sha256": "c1d9030254e5b1e9581065166ab501b7aad9f2e07756551aefa8b18302c2b829"
+  },
+  "dst": {
+    "filename": "dst-provisional-202210.html",
+    "url": "https://wdc.kugi.kyoto-u.ac.jp/dst_provisional/202210/index.html",
+    "bytes": 5714,
+    "sha256": "a9ddc03aefdc7bd3a69a70cef2a20093186981e3ac62367c08b61406ec502240"
+  },
+  "days": [
+    {
+      "date": "2022-10-02",
+      "role": "solar_context",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221002_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221002_v2-2-2.nc",
+        "bytes": 301122,
+        "sha256": "d46b53f70037286f8a61b3e8d47b998fa78fef6774f1fa9f4e8ccc4c041ce556"
+      },
+      "swpc": {
+        "filename": "20221002events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221002events.txt",
+        "bytes": 6038,
+        "sha256": "2a536465da0a92ba721b4c3e2ea912432b15ec701298e9dc0593b56761c9b984"
+      }
+    },
+    {
+      "date": "2022-10-06",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221006_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221006_v2-2-2.nc",
+        "bytes": 299146,
+        "sha256": "598995da9df8ee03d184e8cfdc09ecdb589bff2f3530ac5ad99d4c85d7d75a46"
+      },
+      "swpc": {
+        "filename": "20221006events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221006events.txt",
+        "bytes": 1888,
+        "sha256": "ece439f5680cc5ec22422a5a42e961954503f9e66e65887634ee4edf09b403c9"
+      }
+    },
+    {
+      "date": "2022-10-08",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221008_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221008_v2-2-2.nc",
+        "bytes": 299062,
+        "sha256": "366efd713600e0f0ca1a468014a049e3a69048ee6dd9189474141e22a46efebb"
+      },
+      "swpc": {
+        "filename": "20221008events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221008events.txt",
+        "bytes": 2870,
+        "sha256": "7956b660f261f063f502dc99af3bb6cf4530bf67edd80168bad1162feba69093"
+      }
+    },
+    {
+      "date": "2022-10-09",
+      "role": "event",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221009_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221009_v2-2-2.nc",
+        "bytes": 300296,
+        "sha256": "a923a8c8ab94ab07c182e448fbca426f5c728042a5c254b7bc574ffa5d136ff3"
+      },
+      "swpc": {
+        "filename": "20221009events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221009events.txt",
+        "bytes": 2216,
+        "sha256": "fd1595eb1d6d33c84e8a9a2859284fc929796188f88ec9e86da8a7cf816aec5c"
+      }
+    },
+    {
+      "date": "2022-10-10",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221010_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221010_v2-2-2.nc",
+        "bytes": 299825,
+        "sha256": "e5a1bf63bc36d0b2420e936ce8e708bcc556d69cb592181eb577306ff803772b"
+      },
+      "swpc": {
+        "filename": "20221010events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221010events.txt",
+        "bytes": 3515,
+        "sha256": "3156d5163b0a9f9b9124a6449b7dee7c89d72ca407175beba4989956de4f3382"
+      }
+    },
+    {
+      "date": "2022-10-11",
+      "role": "solar_context",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221011_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221011_v2-2-2.nc",
+        "bytes": 299410,
+        "sha256": "5029094168374225d9d9129f96753e1ab666bbe7d5a89d07889517fa810c1cd4"
+      },
+      "swpc": {
+        "filename": "20221011events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221011events.txt",
+        "bytes": 5874,
+        "sha256": "d0fdc79861cc6ab20a5d4ac8d911a9ba8fb852ef9400f76fc9f473434e4466da"
+      }
+    },
+    {
+      "date": "2022-10-14",
+      "role": "reserved_challenge",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221014_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221014_v2-2-2.nc",
+        "bytes": 297841,
+        "sha256": "72c0d41e6b7069a650ba2d95bce5ad4f828d96e58410aa2bc54dded938a5a0e6"
+      },
+      "swpc": {
+        "filename": "20221014events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221014events.txt",
+        "bytes": 823,
+        "sha256": "3a60bb1356493c46fd73c1ae5fd9860cf59d14ea0996f8413b457091d731d250"
+      }
+    },
+    {
+      "date": "2022-10-16",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221016_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221016_v2-2-2.nc",
+        "bytes": 297069,
+        "sha256": "492b1ca39433dcf980cfa0b2fbeb0d8f87d1f98c66fcdbb4893472573d5526cb"
+      },
+      "swpc": {
+        "filename": "20221016events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221016events.txt",
+        "bytes": 1561,
+        "sha256": "c85eb0bd3ff4fc9a65b209169b51a995f69195b2d062df077eceb9af76c43774"
+      }
+    },
+    {
+      "date": "2022-10-22",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221022_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221022_v2-2-2.nc",
+        "bytes": 296520,
+        "sha256": "c8c8345f266fe3c9116b4622565147aeb5c761aeea60e456920a54c1ed2f6f49"
+      },
+      "swpc": {
+        "filename": "20221022events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221022events.txt",
+        "bytes": 1398,
+        "sha256": "1dd761f46a0655234c6774da66e94ecb43b7063a700e06712625366766882248"
+      }
+    },
+    {
+      "date": "2022-10-23",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221023_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221023_v2-2-2.nc",
+        "bytes": 295447,
+        "sha256": "8bc4db5e6389bcfe220482fa20aa72fc54e55d662137af1747dbdd2d72aa6bf8"
+      },
+      "swpc": {
+        "filename": "20221023events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221023events.txt",
+        "bytes": 1071,
+        "sha256": "b9b69829e8cfae3f1df0b0d82f42677510072c686d8f3bbf517ae1630c22128b"
+      }
+    },
+    {
+      "date": "2022-10-29",
+      "role": "comparison_candidate",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221029_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221029_v2-2-2.nc",
+        "bytes": 296995,
+        "sha256": "dcabaf9565a72ade7767858c5782884fde969c6d488dc6fba5c7b70bec8b6f84"
+      },
+      "swpc": {
+        "filename": "20221029events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221029events.txt",
+        "bytes": 2298,
+        "sha256": "3f6465ba7dc8b90221b2bfbe62271656408969480098d9685213fe1edc04f075"
+      }
+    },
+    {
+      "date": "2022-10-30",
+      "role": "solar_context",
+      "goes": {
+        "filename": "sci_xrsf-l2-avg1m_g16_d20221030_v2-2-2.nc",
+        "url": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/goes16/l2/data/xrsf-l2-avg1m_science/2022/10/sci_xrsf-l2-avg1m_g16_d20221030_v2-2-2.nc",
+        "bytes": 295307,
+        "sha256": "2bb79e0f7625b888c21c6233792140cec062ba30ea6182f15752b83d69e0f41f"
+      },
+      "swpc": {
+        "filename": "20221030events.txt",
+        "url": "https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/20221030events.txt",
+        "bytes": 2299,
+        "sha256": "d8064186e1aa52fcc6a6f98e91c197544d18689da26f28a4ad2720d82769bd97"
+      }
+    }
+  ]
+}

@@ -33,6 +33,14 @@
       "sha256": "da07621a150aeb2c35621222241063f4dce1b0c8dc872be859eb477f9641c90f"
     },
     {
+      "date": "2022-10-06",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_06.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_06.csv",
+      "bytes": 1840408,
+      "sha256": "411896caa4c6dee96b157087012c378dedc6b720b14b79de8c6b7a29ec25aa82"
+    },
+    {
       "date": "2022-10-08",
       "role": "comparison_candidate",
       "filename": "vlf_ok1dub_data_2022_10_08.csv",
@@ -81,12 +89,28 @@
       "sha256": "15124bc4863f286cc8cca834f76521f16952ccc85a7bf2ee7d918ecd316e7d32"
     },
     {
+      "date": "2022-10-22",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_22.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_22.csv",
+      "bytes": 1798933,
+      "sha256": "206e30c0967a0f6d2ad2a958e0760f64766e5ab67f9613f35e7f99035337ae2a"
+    },
+    {
       "date": "2022-10-23",
       "role": "comparison_candidate",
       "filename": "vlf_ok1dub_data_2022_10_23.csv",
       "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_23.csv",
       "bytes": 1795949,
       "sha256": "24e8f93ed2e847d444725cda99862f5414630b9a740cfc00bacf14f99f6c2fe8"
+    },
+    {
+      "date": "2022-10-29",
+      "role": "comparison_candidate",
+      "filename": "vlf_ok1dub_data_2022_10_29.csv",
+      "url": "https://www.ok1dub.cz/vlf/monthly_csv_data/2022/10/vlf_ok1dub_data_2022_10_29.csv",
+      "bytes": 1799440,
+      "sha256": "35f68c4682c655cb253d7b412407e172130b9892218c6e348c231967e38b227f"
     },
     {
       "date": "2022-10-30",

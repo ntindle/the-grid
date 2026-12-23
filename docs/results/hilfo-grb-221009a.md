@@ -24,8 +24,8 @@ between unique labels. It does not interpolate or claim exact clock accuracy.
 
 | October 2022 dates | Physical rows per day | Unique UTC labels per day |
 | --- | ---: | ---: |
-| 2, 8, 9, 10, 11, 14, 16 | 1,440 | 1,439 |
-| 23 | 1,439 | 1,438 |
+| 2, 6, 8, 9, 10, 11, 14, 16 | 1,440 | 1,439 |
+| 22, 23, 29 | 1,439 | 1,438 |
 | 30 | 1,438 | 1,437 |
 
 These counts use [12:30, 14:30) UTC. On event day the repeated label at
@@ -34,6 +34,10 @@ event-day [14:00, 15:00) window contains 720 unique five-second labels and
 covers the cataloged C3.9 episode. Treat it as an attribution challenge, not
 a negative. Dates 2, 11 and 30 have [cataloged solar overlap](https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_event_reports/2022/10/);
 the October 14 challenge remains reserved, not a certified quiet window.
+The three added comparison dates (6, 22, 29) also have one repeated label
+with identical values in each window, and a ten-second step; 22 and 29
+have additional irregular timing. The [environmental screen](ground-context-grb-221009a.md)
+qualifies none of these as negative controls.
 Coverage does not qualify matched controls: illumination, transmission and
 receiver behavior still need screening before freezing a score. No event
 amplitude, recovery statistic, false-alarm rate or direction is reported.
