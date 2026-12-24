@@ -41,3 +41,17 @@ qualifies none of these as negative controls.
 Coverage does not qualify matched controls: illumination, transmission and
 receiver behavior still need screening before freezing a score. No event
 amplitude, recovery statistic, false-alarm rate or direction is reported.
+
+## Exact-grid compatibility
+
+A separate label-only check on the pinned October 8 and 9 files found that
+all 360 labels in October 8 [12:30,13:00) UTC have seconds modulo five equal
+to four; none are on a grid anchored at 12:30:00. The October 9 two-hour
+window has 1,439 exact five-second grid labels, one repeated identical
+measurement at 13:12:50 (zero-based parsed record indices 10234 and 10235),
+and no record labeled 13:12:55. This does not establish whether a physical
+measurement was lost or mislabeled. This is a useful real missing-slot
+challenge for the inclusive search API. Do not round training timestamps
+onto the event grid or discard duplicate provenance. A native time-support
+policy and duplicate mapping must precede a scored replay. No amplitudes
+were scored in this check.
