@@ -2,7 +2,8 @@
 
 - Normalize source clocks explicitly before UTC alignment; point samples and
   time-integrated bins are not interchangeable. Preserve original bin support
-  and exposure, mask catalogued bad intervals, and fail on mislabeled cadence.
+  and exposure, mask invalid measurements (without deleting raw samples or masking unrelated
+  channels), and fail on mislabeled cadence.
 - Separate archive-index verification from retrieving and parsing real bytes.
   Pin exact analysis inputs by version and checksum. Do not check raw archive
   files into the repo by default.
@@ -15,3 +16,10 @@
 - Preserve coarse environmental covariates (Kp, Dst and GOES averages) at
   native support. Separate average QC from excluded-input and correction flags;
   a catalog event or missing report is not by itself a path-specific veto.
+
+- Keep inclusive discovery separate from the strict calibrated finite-grid
+  search. In a partial row, score only genuinely valid observations using
+  their marginal covariance and fixed response; retain missing/flagged
+  reasons, network dependencies and unscoreable times. Context labels must
+  not alter context-blind scores or candidate membership. Do not treat
+  changing-support scores as calibrated or a single receiver as corroboration.

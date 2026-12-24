@@ -6,7 +6,7 @@ Named after the planetary detection network in *He Who Fights with Monsters*. Th
 
 White holes motivated the project: hypothetical objects or black-hole transitions might produce emissions or disturbances that existing surveys do not recognize. No confirmed white hole or unique observational signature is established. The broader goal is model-aware and model-agnostic discovery of unusual physical events, not confirmation of a predetermined theory.
 
-A signal may be individually insignificant in many instruments yet jointly significant when its timing, spatial pattern and physical response agree. Conversely, common environmental causes can create convincing false coincidences. The GRID must distinguish these cases.
+A signal may be individually insignificant in many instruments yet jointly significant when its timing, spatial pattern and physical response agree. Conversely, common environmental causes can create convincing false coincidences. The GRID must distinguish these cases without discarding potentially informative coverage. Search for previously missed signals throughout the available data, including periods of known events, environmental disturbances and partial instrument coverage. Preserve the raw measurements and quality metadata; invalid or absent samples are not observations, but do not disqualify valid measurements from other instruments. Treat known events and environmental activity as competing explanations, not automatic vetoes. Discovery, attribution and statistical validation are distinct stages.
 
 ## Monitoring registry
 
@@ -30,11 +30,11 @@ For every source record archive/API, access restrictions, licensing, historical 
 
 Raw immutable observations and provenance -> normalized UTC/appropriate physical time coordinates with explicit uncertainty -> quality masks and alignment -> environmental/background models -> residual data lake -> fixed and exploratory search engines -> global null calibration -> localization and candidate dossiers -> independent validation.
 
-Store raw checksums, source versions, transformation parameters, model versions, search configuration and reproducible outputs. Never silently fill missing observations. Maintain a physical coupling registry distinguishing demonstrated, plausible, speculative and unsupported sensor responses.
+Store raw checksums, source versions, transformation parameters, model versions, search configuration and reproducible outputs. Never silently fill missing observations. Retain candidate-level coverage, quality and alternative explanations, including single-instrument candidates and subsequent arrivals after a strong signal. Use qualified control periods for calibration, not as a restriction on the data searched. See [inclusive discovery](architecture/inclusive-discovery.md) for the current exact-grid interface. Maintain a physical coupling registry distinguishing demonstrated, plausible, speculative and unsupported sensor responses.
 
 ## Scientific safeguards
 
-Model solar activity, space weather, weather, tides, instrument drift, orbital effects, human schedules, outages and shared processing. Use held-out instruments, time shifts or block resampling that preserve relevant dependencies, negative controls, synthetic injections and prospective tests. Repeat the entire adaptive search under the null; report global false-alarm rates, trial counts, uncertainty and sensitivity. Empirical p-values have finite resolution. Do not interpret anomaly scores as probabilities of white holes. A null result is useful and must be reported.
+Model solar activity, space weather, weather, tides, instrument drift, orbital effects, human schedules, outages and shared processing. Use held-out instruments, time shifts or block resampling that preserve relevant dependencies, negative controls, synthetic injections and prospective tests. Repeat the entire adaptive search under the null, including changes in measurement support, template selection and context-dependent modeling; report global false-alarm rates, trial counts, uncertainty and sensitivity. Empirical p-values have finite resolution. Do not interpret anomaly scores as probabilities of white holes. A null result is useful and must be reported.
 
 ## Milestones and definition of functional
 

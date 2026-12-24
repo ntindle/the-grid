@@ -28,7 +28,7 @@ Prioritize retained historical observations with reproducible access over hypoth
 2. Inventory archive coverage and quality without selecting channels solely because they show a target anomaly.
 3. Separate exploratory event-conditioned analysis from confirmatory evaluation. Use discovery events to learn responses; freeze source selection, preprocessing, models, thresholds and search space before evaluating held-out events.
 4. Include matched quiet windows, terrestrial confounders, unrelated event classes, synthetic injections and dependency-preserving nulls. Account for all adaptive choices and trials.
-5. Run timestamp-blind searches on held-out windows, then reveal reference labels. Compare single-channel, conventional multi-instrument and expanded cross-domain baselines.
+5. Run timestamp-blind searches on held-out windows, then reveal reference labels. Preserve all usable observations and overlapping event candidates; qualify controls for calibration without restricting discovery to quiet conditions. Attribute and validate separately from discovery. Compare single-channel, conventional multi-instrument and expanded cross-domain baselines.
 6. Report detection efficiency, false alarms per unit time, timing and localization errors where resolvable, uncertainty, incremental contribution of each source family, coverage and negative results.
 7. Publish reproducible code, source manifests, checksums, configurations, permitted data or retrieval scripts and machine-readable results. Enable independent researchers to rerun the benchmark.
 

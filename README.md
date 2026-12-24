@@ -7,10 +7,12 @@ Initial target: reproduce known astrophysical events using independent monitorin
 ## Quick start
 Python 3.11+. Install with `pip install -e .`, run `python -m grid.demo`, and test with `python -m unittest discover -s tests`.
 
+For partial instrument coverage, use the [inclusive discovery API](docs/architecture/inclusive-discovery.md). Its per-time scores are explicitly uncalibrated and preserve context and flagged/missing observations; the existing calibrated CLI still requires complete finite matrices.
+
 ## Roadmap
 1. Audit monitor access, cadence, provenance, licensing and dependencies.
 2. Implement Fermi, GOES, NMDB and GNSS TEC adapters.
-3. Blind replay of GRB 221009A with solar controls.
+3. Retrospective replay of GRB 221009A with solar-context comparisons; held-out recovery for validation.
 4. Directional and sidereal stacking, covariance changes and causal lag models.
 5. Global false-alarm calibration and independent validation.
 
