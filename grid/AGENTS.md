@@ -23,3 +23,10 @@
   reasons, network dependencies and unscoreable times. Context labels must
   not alter context-blind scores or candidate membership. Do not treat
   changing-support scores as calibrated or a single receiver as corroboration.
+
+- For ASOS Page 2 pressure, preserve source record numbers, original fields,
+  duplicate labels and separate co-located sensor slots. Resolve identical
+  observations only; conflicting or present-vs-missing duplicates stay
+  ambiguous without losing their originals. Station agreement is a quality
+  annotation, not an automatic veto. Minute averages are not point samples;
+  reporting latency is not clock offset.

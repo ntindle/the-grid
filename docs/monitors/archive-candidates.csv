@@ -135,3 +135,5 @@ Atmosphere,Ringler et al. Tonga and Fiji pressure MiniSEED,verified native data 
 Radio and timing,HILFO OK1DUB VLF daily CSV,twelve pinned five-second candidate windows with native timestamp and header QC
 Geomagnetic,GFZ definitive Kp WDC,verified 2022 fixed-width archive; coarse context
 Geomagnetic,Kyoto provisional Dst,verified October 2022 hourly table; coarse context
+Atmosphere,NOAA NCEI ASOS DSI-6406 Page 2,verified regional pressure replay
+Atmosphere,AWI Neumayer III January 2022 PANGAEA 947093,verified bytes and minute coverage; not integrated

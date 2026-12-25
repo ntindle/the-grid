@@ -21,7 +21,7 @@ These are research hypotheses, not established detection capabilities. Seek aggr
 ## Experimental approaches
 
 - Passive planetary interferometry: use known transmitters and geographically distributed receivers to compare phase, frequency, amplitude and arrival-time residuals. Model ionosphere, clock offsets and transmitter dependencies.
-- Mass optical photometry: normalize fixed cameras and solar sensors, compare illumination across regions and reject weather, exposure and lightning.
+- Mass optical photometry: normalize fixed cameras and solar sensors, compare illumination across regions and annotate or model weather, exposure and lightning.
 - Radiation proxy studies: compare aggregate hardware upset and CMOS event rates with calibrated particle monitors, controlling device exposure and workload.
 - Clock residual studies: compare independent clock families rather than counting clients of one reference as independent.
 - Fiber sensing: use existing instrumented cables where access and calibration permit; ordinary fiber traffic is not automatically a strain measurement.
