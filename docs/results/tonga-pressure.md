@@ -128,3 +128,45 @@ held-out measurement family.
 The [fixed-source phase protocol](../research/tonga-pressure-phase.md)
 defines native-support contrast and holdout rules separately from this
 coverage audit, before examining the regional target waveforms.
+
+### Fixed-source first-pass pressure-front experiment
+
+The [v1 protocol](../research/tonga-pressure-phase.md) was frozen in
+[commit cad2984](https://github.com/ntindle/the-grid/commit/cad29840db28c64fbc546b7a1454796499f167a9)
+before opening the target waveforms for phase scoring. Six pinned January
+ASOS files were freshly retrieved, verified, and scored with the same
+native-minute contrast rule. The cache-only second run was byte-identical:
+SHA-256 `f098af90817f895ee55aef7e2b5c9be5bb3c85bea97da7207d0747a04d2563d7`.
+Each retained padded window includes the original rows, per-slot contrasts,
+and signed site scores outside the physical envelope.
+
+| Site | Role | Jan 15 first-pass band (UTC, inclusive) | Scored / expected | Selected rise (UTC label) | Contrast (0.001 inHg) | Proxy minus fitted prediction (min) |
+|---|---|---|---:|---|---:|---:|
+| PGUM | development | 08:59–09:56 | 58/58 | 09:28 | 27.6 | −10.7 |
+| PHNL | development | 08:23–09:14 | 52/52 | 08:56 | 29.2 | −1.0 |
+| KSFO | development | 11:16–12:32 | 77/77 | 12:22 | 14.8 | +8.0 |
+| KDTO | held out | 12:40–14:07 | 88/88 | 13:12 | 12.0 | −37.8 |
+| KEWR | held out | 14:29–16:11 | 103/103 | 15:18 | 11.0 | −35.6 |
+| KJFK | held out | 14:31–16:13 | 0/103 | unscoreable | — | — |
+
+The development fit landed on **both prior boundaries** (04:13 UTC,
+295 m/s), with RMS label residual 464.6 s (7.7 min). The held-out proxies
+preceded predictions by about 38 and 36 minutes. This is a **negative
+validation result for the common strongest-rise proxy and constant-speed
+model as specified**, not a non-detection of the known eruption. A unique
+positive contrast in a wide band can select a different pressure-front
+phase or a local disturbance; neither a common phase nor independent
+confirmation follows. JFK lacks all labels even in the larger 233-minute
+padded window. Denton had two usable slots; the other four scored sites
+had three. The same-site slots were not weighted as independent stations.
+No p-value, localization, phase uncertainty or sensitivity estimate is
+reported.
+
+Do not retune v1 against Denton or Newark. Their values are now observed
+and cannot serve as fresh holdouts for a revised estimator. A future
+protocol should distinguish first rise from later stronger features,
+compare forward-averaged waveforms and preserve multiple plausible phase
+associations rather than picking the peak nearest a known model. Reserve
+Neumayer and additional as-yet-unscored stations for testing a frozen
+revision; independently qualify control windows. Known repeat arrivals
+and weather context remain visible, never automatic vetoes.

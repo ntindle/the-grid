@@ -20,7 +20,7 @@ These are candidate benchmarks, not claims that every listed channel responds. T
 
 ## Archive-first discovery
 
-Prioritize retained historical observations with reproducible access over hypothetical proprietary telemetry. Candidate archives include PingER, CAIDA Skitter and Ark, RIPE Atlas ping/traceroute/NTP, RouteViews, RIPE RIS, NOAA radar and weather, IGS, Landsat, GOES, geomagnetic archives, OpenSky, seismic archives, CERN Open Data, GWOSC, AAVSO, GDELT and Common Crawl. Verify actual coverage, raw data availability, licensing, cadence and completeness individually. Internet latency is primarily a network observable, not a precision spacetime detector.
+Prioritize retained historical observations with reproducible access over hypothetical proprietary telemetry. Candidate archives include PingER, CAIDA Skitter and Ark, RIPE Atlas ping/traceroute/NTP, RouteViews, RIPE RIS, NOAA radar and weather, IGS, Landsat, GOES, geomagnetic archives, OpenSky, seismic archives, CERN Open Data, GWOSC, AAVSO, GDELT and Common Crawl. Verify actual coverage, raw data availability, licensing, cadence and completeness individually. Internet latency is primarily a network observable, not a precision spacetime detector. The [Tonga RIPE Atlas archive qualification](../monitors/ripe-atlas.md) distinguishes recorded packet timeouts from absent measurements.
 
 ## Experimental protocol
 

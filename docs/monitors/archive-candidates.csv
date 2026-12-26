@@ -1,5 +1,5 @@
 domain,archive,verification_status
-Radio and timing,RIPE Atlas ping/traceroute/NTP,candidate
+Radio and timing,RIPE Atlas ping/traceroute/NTP,verified historical Tonga ICMP and connection-event bytes; sparse adapter pending
 Radio and timing,PingER,candidate
 Radio and timing,CAIDA Skitter,candidate
 Radio and timing,CAIDA Ark,candidate
