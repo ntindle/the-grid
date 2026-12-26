@@ -124,3 +124,7 @@ checks only. Publication QC removes known bad raw measurements; timestamp
 averaging endpoints are not verified. No Neumayer amplitude inspection or
 adapter yet; retain as a geographically distinct, independently sourced
 held-out measurement family.
+
+The [fixed-source phase protocol](../research/tonga-pressure-phase.md)
+defines native-support contrast and holdout rules separately from this
+coverage audit, before examining the regional target waveforms.

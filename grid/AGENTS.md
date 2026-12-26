@@ -30,3 +30,8 @@
   ambiguous without losing their originals. Station agreement is a quality
   annotation, not an automatic veto. Minute averages are not point samples;
   reporting latency is not clock offset.
+
+- For pressure-front timing, freeze the native-support contrast, physical
+  envelope, phase ambiguity rules, and regional holdouts before examining
+  target values. A known-source fit is not localization or a detection;
+  preserve signed scores outside the envelope and unselected candidates.
