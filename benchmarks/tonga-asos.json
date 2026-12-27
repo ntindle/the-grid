@@ -223,5 +223,18 @@
         }
       }
     }
+  },
+  "neumayer": {
+    "filename": "neumayer-202201.tab",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.947093?format=textfile",
+    "bytes": 4635892,
+    "sha256": "6878f142f9e33f55396a4fbc5fa076db60692a4d1147b65956a77ac8f5399f47",
+    "month": "2022-01",
+    "lat_lon_deg": [
+      -70.65,
+      -8.25
+    ],
+    "license": "CC BY 4.0",
+    "doi": "10.1594/PANGAEA.947093"
   }
 }

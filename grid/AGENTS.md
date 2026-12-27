@@ -35,3 +35,8 @@
   envelope, phase ambiguity rules, and regional holdouts before examining
   target values. A known-source fit is not localization or a detection;
   preserve signed scores outside the envelope and unselected candidates.
+
+- Pressure candidate extrema are generated independent of physical arrival
+  annotations. Preserve all signed candidates, tied intervals and missing
+  scores; mark first-rise proxies unresolved when coverage or baseline
+  support is inadequate. A descriptive MAD threshold is not a p-value.
