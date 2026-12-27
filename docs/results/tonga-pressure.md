@@ -121,9 +121,9 @@ headers but distinct metadata (Digiquartz 6000-16B SN107123 and Vaisala
 PTB330 SN S4540354). Preserve both as one site. Jan 15 [12:30,14:00)
 and neighboring dates Jan14/16/17 each have 90 labels; these are coverage
 checks only. Publication QC removes known bad raw measurements; timestamp
-averaging endpoints are not verified. No Neumayer amplitude inspection or
-adapter yet; retain as a geographically distinct, independently sourced
-held-out measurement family.
+averaging endpoints are not verified. At this coverage-only stage, the Neumayer amplitudes were not inspected.
+The separately frozen v2 experiment below integrates this geographically
+distinct archive.
 
 The [fixed-source phase protocol](../research/tonga-pressure-phase.md)
 defines native-support contrast and holdout rules separately from this
@@ -170,3 +170,70 @@ associations rather than picking the peak nearest a known model. Reserve
 Neumayer and additional as-yet-unscored stations for testing a frozen
 revision; independently qualify control windows. Known repeat arrivals
 and weather context remain visible, never automatic vetoes.
+
+### Multi-phase catalog and Antarctic waveform holdout
+
+The [v2 protocol](../research/tonga-pressure-catalog.md) was frozen in
+[commit 68f7c4b](https://github.com/ntindle/the-grid/commit/68f7c4bd57edb0d4f07d2c8d18d879df94bc2d0a)
+before scoring the Neumayer waveforms. The original v1 failed experiment
+above is unchanged. This independent data adapter uses the January
+station-pressure publication by Schmithüsen and Ockenfuß (2022),
+[DOI 10.1594/PANGAEA.947093](https://doi.pangaea.de/10.1594/PANGAEA.947093),
+CC BY 4.0. Both redundant pressure channels retain device identities,
+native hPa, archived labels and the original tabular source-line fields.
+All 44,640 labels in the January file are consecutive; the six-day
+experiment window contains both numeric slots on all 8,640 labels.
+The publication already removes known erroneous measurements, so these
+are not raw six-second samples or a clock-accuracy assessment.
+
+The CLI consumed seven pinned actual archives; the initial sequential
+fetch returned HTTP 503 at San Francisco and was resumed with the same
+pinned files. A cache-only rerun reproduced all 52,713,089 JSON bytes
+(SHA-256 `987155e03b57e28a4d876d3edb143a2a1281fb13302d080cf47b25922dfef62d`).
+
+Across Jan 14–19 UTC, 56,266 of 60,480 possible site-minute labels
+are archived and 56,086 have a site contrast. The detector catalogs
+6,690 signed extrema, 524 tagged by the descriptive four-robust-scale
+rule. There are 5,875 extrema outside all four broad path envelopes,
+including 343 tagged candidates. Sixteen tagged extrema precede the
+published 04:28 UTC main-pulse origin. These are pressure features,
+not 524 detected events or an estimate of false alarms; the off-model
+candidates remain available for further attribution.
+
+| Site | Present / 8,640 | Extrema | Elevated | Elevated outside all 4 bands | First elevated rise UTC Jan 15 | Difference from fixed reference |
+|---|---:|---:|---:|---:|---|---:|
+| PGUM | 6,333 | 703 | 12 | 6 | 09:20 | −10.0 min |
+| PHNL | 8,461 | 891 | 35 | 14 | 08:46 | −5.3 min |
+| KSFO | 8,640 | 1,012 | 38 | 21 | 11:53 | −1.0 min |
+| KDTO | 8,432 | 1,155 | 51 | 35 | 13:12 | −10.7 min |
+| KEWR | 7,914 | 969 | 89 | 47 | 15:18 | +0.5 min |
+| KJFK | 7,846 | 1,019 | 97 | 59 | unresolved, missing first band | — |
+| Neumayer | 8,640 | 941 | 202 | 161 | 13:06 | +3.3 min |
+
+Neumayer's first elevated positive contrast is 0.355 hPa at the 13:06
+archived label, using both pressure slots; the fixed literature prediction
+is approximately 13:03 UTC. Its Jan 14 baseline contrast median/MAD is
+0.012/0.014 hPa. There are twelve signed extrema in the first broad band,
+six elevated, and later possible passages with additional candidates.
+This is an encouraging independent-archive timing comparison, **not a
+verified identical phase** or a calibration of error rates. There was
+no adjustment of the reference speed or origin and no nearest-peak
+selection. The reference is the independently published global
+estimate, not a new GRID fit. All ASOS sites were revealed by v1,
+and the Neumayer waveform is now revealed as well.
+
+The v2 earliest-rise proxy can differ from v1's strongest rise, for
+example by 29 minutes at San Francisco. The independently published
+Atlantic City N1 pressure label at 15:19 UTC and regional 14:45–15:30
+UTC first-pass interval ([Rabinovich et al., Table 2](https://zenodo.org/records/15274516))
+provide context for Newark's 15:18 proxy, not a co-located phase
+determination. [Horváth et al., Figs. 11 and 12](https://doi.org/10.1029/2023JD039329)
+report spatially varying speeds and multiple fronts in Texas; their
+13:11 UTC C12 brightness-temperature second difference is not a
+Denton pressure pick. These comparisons do not overturn the failed
+v1 fit or justify tuning against now-revealed sites.
+
+The first-phase rule, amplitude scale, physical annotations, and full
+catalog must be independently evaluated on untouched datasets. Weather
+and repeat passages can overlap; Jan 14 is not a qualified null.
+No directional localization, significance or sensitivity is claimed.
