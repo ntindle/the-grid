@@ -40,3 +40,8 @@
   annotations. Preserve all signed candidates, tied intervals and missing
   scores; mark first-rise proxies unresolved when coverage or baseline
   support is inadequate. A descriptive MAD threshold is not a p-value.
+
+- Full-time pressure coincidence scans retain every origin/speed trial,
+  availability masks and both signed response masks. Compare block maxima
+  with exact support and trial exposure visible; do not equate equal-length
+  days or duplicated rounded delays with exchangeable independent trials.
