@@ -237,3 +237,61 @@ The first-phase rule, amplitude scale, physical annotations, and full
 catalog must be independently evaluated on untouched datasets. Weather
 and repeat passages can overlap; Jan 14 is not a qualified null.
 No directional localization, significance or sensitivity is claimed.
+
+### Full January fixed-source coincidence search
+
+[Protocol](../research/tonga-coincidence.md) and implementation were frozen
+in [commit c5f4590](https://github.com/ntindle/the-grid/commit/c5f4590f293fcb05091d8ab79863c0dbd47474d2)
+before scoring the full-month comparison. This uses the already revealed
+Tonga source and January 15 waveforms for retrospective method development,
+not a blind eruption discovery. Seven fresh pinned archives were retrieved.
+The cache-only rerun matched byte-for-byte
+(90,096,738 bytes, SHA-256
+`6fa468e193ca56cd3cbb18d7c09602ad01aced0d884350eb09148fd2f6e5aab1`).
+The output includes 278,481 present of 312,480 possible site-minute
+labels, 277,706 standardized site contrasts, and 1,830,240 origin/speed
+trials (44,640 minute labels × 41 speed templates). There are 11,082
+trials with no available site score, retained as unscoreable.
+The 41 delay vectors are distinct, but neighboring trials share
+overlapping measurement support and are highly dependent.
+
+The largest same-sign concurrence count on each UTC origin day was:
+
+| Descriptive period | Daily maximum = 0 | = 1 | = 2 | = 3 | = 4 |
+|---|---:|---:|---:|---:|---:|
+| Jan 1–7 (training overlaps; included in scan) | 1 | 4 | 2 | 0 | 0 |
+| Jan 8–30 excluding Jan 15 | 7 | 11 | 4 | 0 | 0 |
+| Jan 15 known-event day | 0 | 0 | 0 | 0 | 1 |
+| Jan 31 (archive truncation) | 0 | 1 | 0 | 0 | 0 |
+
+January 15 is the only day reaching four sites above the descriptive
+threshold with common sign at the source-conditioned delays. There
+are 79 tied maximum trials, none selected over another:
+
+- 30 positive-count trials from origin labels 04:04–04:20 UTC
+  (17 distinct labels), speed 301–312 m/s.
+- 49 negative-count trials spanning 04:07–04:39 UTC
+  (25 distinct labels), speed 295–317 m/s.
+
+All maxima have available mask 95 (Guam, Honolulu, San Francisco,
+Denton, Newark, Neumayer), with response mask 71 (Guam, Honolulu,
+San Francisco, Neumayer), and JFK unavailable. The 04:28 UTC,
+318 m/s grid point nearest the external nominal reference has
+two positive and one negative responses (same available mask),
+not the maximum. Do not shift the reference after looking at these
+results. The presence of two signs and numerous tied origins/speeds
+is evidence of phase ambiguity, not precise source timing or direction.
+The scan is not a validation of the v1 strongest-rise fit.
+
+The exact six-site support mask at the January 15 maximum appears in
+18,749 trials that day. Only five other non-training dates have any
+trials with that same mask: Jan 10 (13,450, maximum 0), Jan 11
+(11,164, max 1), Jan 14 (6,384, max 1), Jan 18 (410, max 0),
+Jan 24 (1,353, max 0). Trial exposure and meteorological state
+differ; they are **not exchangeable null scans**. Thus the known
+event day leading this exploratory month ranking is encouraging but
+does not establish false-alarm probability or detection significance.
+Days with possible repeat passages remain included, and the code
+preserves every trial and signed, unshifted site trace. A validated
+future experiment requires independent, context-matched full-search
+blocks and an evaluation on previously unseen events/sites.
