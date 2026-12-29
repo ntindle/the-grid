@@ -45,3 +45,10 @@
   availability masks and both signed response masks. Compare block maxima
   with exact support and trial exposure visible; do not equate equal-length
   days or duplicated rounded delays with exchangeable independent trials.
+
+- For HILFO native-label contrast replay, resolve duplicates per channel and
+  retain all source indices, exact support gaps and irregular label phases.
+  Do not round a shifted training phase onto another day's clock. Use the
+  fixed contrast and baseline in docs/research/hilfo-native-contrast.md;
+  single-receiver channel scores and catalog annotations do not establish
+  independent detection or false-alarm calibration.
