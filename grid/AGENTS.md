@@ -52,3 +52,9 @@
   fixed contrast and baseline in docs/research/hilfo-native-contrast.md;
   single-receiver channel scores and catalog annotations do not establish
   independent detection or false-alarm calibration.
+
+- RIPE Atlas is sparse infrastructure context: keep measurement, storage and
+  traceroute end timestamps distinct, preserve duplicate/out-of-order sources,
+  and distinguish explicit packet timeout from no returned record. Report
+  target/hop equivalence groups, never raw endpoint addresses or prefixes.
+  Network effects share dependencies and are not physical arrival picks.
