@@ -3,8 +3,9 @@
 RIPE Atlas provides archived active network measurements; internet latency
 is a network observable, not a precision spacetime or atmospheric detector.
 This check uses an institutional public probe (11691, USP Tonga Campus)
-and two documented [built-in measurement IDs](https://atlas.ripe.net/docs/getting-started/built-in-measurements):
+and three documented [built-in measurement IDs](https://atlas.ripe.net/docs/getting-started/built-in-measurements):
 1001 (IPv4 ICMP to k.root-servers.net; nominal 240 s between measurements)
+5001 (IPv4 UDP traceroute to the same target; nominal 1,800 s),
 and 7000 (connect/disconnect events). Anycast, routing changes, campus
 connectivity and common upstream dependencies limit physical interpretation.
 
@@ -33,15 +34,17 @@ received all three packets and 180 explicitly timed out on all three
 (1158 returned RTTs and 540 timeouts). Storage delay spans 40–144 s
 for the event query and 34–48,381 s during recovery. Keep storage timestamp
 separate from measurement timestamp. Counts, identities, timing and schema
-were checked; no RTT amplitude analysis was conducted.
+were checked in the initial coverage audit. The later descriptive RTT
+replay is linked below.
 
 [Cloudflare's outage report](https://blog.cloudflare.com/tonga-internet-outage)
 provides a separate published infrastructure chronology, not independent
 ground-wave evidence. IODA's Jan 15 03:00–07:00 UTC country TO ping-slash24
 and BGP queries returned empty data arrays, not measured zero. Do not
-merge these into a single physical detection. A dedicated sparse-record
-adapter remains necessary; preserve source order, timestamps, timeout and
-missing-record distinctions, query bounds and provenance.
+merge these into a single physical detection. The sparse-record adapter now preserves source order, timestamps, timeout
+and missing-record distinctions, query bounds and provenance. See the
+[replay protocol](../research/ripe-atlas-replay.md) and the
+[reproducible eight-query experiment](../results/tonga-connectivity.md).
 
 The raw RIPE results can include endpoint addresses. Do not redistribute
 raw payloads or report IP addresses/prefixes. Review the
