@@ -1,0 +1,120 @@
+{
+  "window_utc": [
+    "2024-05-10T16:00:00Z",
+    "2024-05-10T19:00:00Z"
+  ],
+  "products": [
+    {
+      "seed_id": "IU.QSPA.00.LHZ",
+      "waveform": {
+        "filename": "IU.QSPA.00.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=00&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 26624,
+        "sha256": "dcbc44891e31b889b2b91f5ed80c6223c260c16049f2566fe32f603901e76ac5"
+      },
+      "response": {
+        "filename": "IU.QSPA.00.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=00&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "21b74294182617dd7273355f3f09cd3d7fd892da2b6deea9fbe317f567e14e58"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.10.LHZ",
+      "waveform": {
+        "filename": "IU.QSPA.10.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=10&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 33280,
+        "sha256": "9118615a38cb38b47e07467e489da2ddb82802b0395ee181ac13fd366faada06"
+      },
+      "response": {
+        "filename": "IU.QSPA.10.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=10&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "a2261158584d1e345a6d2963f6dfc6ef20f493585cd24b37355283e4d3ea9ae0"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.60.LHZ",
+      "waveform": {
+        "filename": "IU.QSPA.60.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=60&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 26112,
+        "sha256": "8830dfaf84a32f70efed8127554488b04449272f41c6c8bd8c9b6e2421bb3b53"
+      },
+      "response": {
+        "filename": "IU.QSPA.60.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=60&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "bec1f1a4c916765495987912bd45eaf08184f2bd337d29d2945e687c9b2a103c"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.70.LHZ",
+      "waveform": {
+        "filename": "IU.QSPA.70.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=70&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 32256,
+        "sha256": "99742e5cbb502ab29ee2796f4c274312815b97203bb0a9912279c9d490d77c99"
+      },
+      "response": {
+        "filename": "IU.QSPA.70.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=70&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "1f3ce308b8423eb0b60e5a0371a8df749589ec2fa8ac881ed87b29e79f662976"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.80.LHZ",
+      "waveform": {
+        "filename": "IU.QSPA.80.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=80&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 21504,
+        "sha256": "12c26f7464000386b061b30544237f4affbe049227b2774b330919dd78dbe271"
+      },
+      "response": {
+        "filename": "IU.QSPA.80.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=80&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "11cb5ff5213cbb01350e377e9e7824bce400175a1977d0ff72b6f8b401c35302"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.40.LF1",
+      "waveform": {
+        "filename": "IU.QSPA.40.LF1.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=40&cha=LF1&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 12800,
+        "sha256": "5d6ddefa781f50689d5110a621692b2cfc281ab71332fadafc7d7f21b236efe9"
+      },
+      "response": {
+        "filename": "IU.QSPA.40.LF1.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=40&cha=LF1&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "6e80d48df53b22ec9e3ce47040ef6051e419ea21692e54403d530f18f39ec0aa"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.40.LF2",
+      "waveform": {
+        "filename": "IU.QSPA.40.LF2.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=40&cha=LF2&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 12288,
+        "sha256": "17cdfa0ad4ecd092082f1a87edd522203d4d9b83d33ad4680ffba39445a8282b"
+      },
+      "response": {
+        "filename": "IU.QSPA.40.LF2.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=40&cha=LF2&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "4467f89ffd6428deacaefcaa93633b1bf429193c52b2eea44aba791c58459439"
+      }
+    },
+    {
+      "seed_id": "IU.QSPA.40.LFZ",
+      "waveform": {
+        "filename": "IU.QSPA.40.LFZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=QSPA&loc=40&cha=LFZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 10240,
+        "sha256": "67bac56ac01d3c97800363cc0ef061fd68cf6a334653307bf63655102b066dd8"
+      },
+      "response": {
+        "filename": "IU.QSPA.40.LFZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=QSPA&loc=40&cha=LFZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "bedd6c2e3c584ef7a15f9e17e80ebb718e7e2aeed89e294037bc6e25c8e294ac"
+      }
+    }
+  ]
+}

@@ -58,3 +58,9 @@
   and distinguish explicit packet timeout from no returned record. Report
   target/hop equivalence groups, never raw endpoint addresses or prefixes.
   Network effects share dependencies and are not physical arrival picks.
+
+- For QSPA response comparisons, preserve record-level native phases and QC;
+  never filter across unqualified gaps or use a single secular sensitivity
+  scalar as a long-period transfer function. Calibrated apparent seismic
+  velocity and co-located magnetic field may reflect common coupling, not
+  independent spatial detection. Acausal filters cannot establish onset.
