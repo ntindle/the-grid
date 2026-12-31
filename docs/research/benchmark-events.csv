@@ -6,7 +6,7 @@ GRB 130427A,2013-04-27,gamma-ray burst,gamma-ray;radio;ionosphere,candidate
 GW170817,2017-08-17,compact merger,GW;gamma-ray;optical;radio,candidate
 GW150914,2015-09-14,compact merger,GW;unrelated negative controls,candidate
 SN 1987A,1987-02-23,supernova,neutrinos;optical,candidate
-May 2024 storm,2024-05-10,geomagnetic storm,magnetic;GNSS;radio;grid;internet,candidate
+May 2024 storm,2024-05-10,geomagnetic storm,magnetic;seismic;GNSS;radio;grid;internet,QSPA single-site full-response replay verified; attribution and calibration pending
 Halloween storms,2003-10-28,solar storm,magnetic;radio;GNSS;particles,candidate
 March 1989 storm,1989-03-13,geomagnetic storm,magnetic;grid;radio,candidate
 July 2012 CME,2012-07-23,solar storm off Earth,STEREO;Earth negative controls,candidate
