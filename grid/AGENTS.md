@@ -64,3 +64,7 @@
   scalar as a long-period transfer function. Calibrated apparent seismic
   velocity and co-located magnetic field may reflect common coupling, not
   independent spatial detection. Acausal filters cannot establish onset.
+- For overlapping known-event QSPA comparisons, freeze separate physical
+  frequency bands and model-arrival annotations before inspecting amplitudes;
+  retain every supported block and the co-occurring magnetic context.
+  Theoretical phase predictions are not observed picks or a quiet null.

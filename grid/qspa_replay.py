@@ -19,8 +19,10 @@ NPTS = 10800
 CLOCK_TOL_NS = 10000
 
 
-def band_weights(f):
-    a, b, c, d = BAND
+def band_weights(f, band=BAND):
+    a, b, c, d = band
+    if not 0 < a < b < c < d < .5:
+        raise ValueError("Invalid band for 1 Hz samples")
     w = np.zeros_like(f)
     inside = (f >= b) & (f <= c)
     rise = (f > a) & (f < b)
@@ -31,14 +33,14 @@ def band_weights(f):
     return w
 
 
-def inverse_band(x, response):
+def inverse_band(x, response, band=BAND):
     """Invert the complex native-unit response only in the declared band."""
     x = np.asarray(x, dtype=float)
     h = np.asarray(response, dtype=complex)
     f = np.fft.rfftfreq(len(x), 1.)
     if x.ndim != 1 or not np.isfinite(x).all() or h.shape != f.shape:
         raise ValueError("Invalid signal or response shape")
-    w = band_weights(f)
+    w = band_weights(f, band)
     active = w > 0
     g = abs(h[active])
     if not len(g) or not np.isfinite(g).all() or min(g) <= 0 or max(g)/min(g) > 1e6:
