@@ -86,3 +86,7 @@ precision is inferred. These eight channels cannot count as eight
 independent sites. A later earthquake comparison with fixed response
 processing, matched storm/no-storm blocks and independently archived
 stations must precede physical attribution and full-search calibration.
+
+A subsequent [overlapping earthquake comparison](chiapas-qspa.md) applies
+the same storm-band estimator and a separate fixed body-wave band to
+both windows, retaining the magnetic disturbance as context.
