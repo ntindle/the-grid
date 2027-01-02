@@ -112,7 +112,7 @@ def records(path, seed_id, lo, hi):
     return np.concatenate(counts), t, metadata
 
 
-def response_for(path, entry, seed_id, time_ns):
+def pinned_channel(path, entry, seed_id, time_ns):
     from obspy import read_inventory, UTCDateTime
 
     root = ET.parse(path).getroot()
@@ -131,11 +131,16 @@ def response_for(path, entry, seed_id, time_ns):
     lo, hi = UTCDateTime(ns=int(time_ns[0])), UTCDateTime(ns=int(time_ns[-1]))
     if channel.start_date > lo or (channel.end_date is not None and channel.end_date <= hi):
         raise ValueError("Response epoch does not cover trace")
-    expected = "m/s" if ch == "LHZ" else "T"
-    resp = inv.get_response(seed_id, lo)
+    return channel, inv.get_response(seed_id, lo), digest
+
+
+def response_for(path, entry, seed_id, time_ns, *, contract=None):
+    channel, resp, digest = pinned_channel(path, entry, seed_id, time_ns)
+    expected, stages = contract if contract is not None else (
+        "m/s" if seed_id.endswith(".LHZ") else "T", 4)
     sens = resp.instrument_sensitivity
-    if (sens.input_units != expected or sens.output_units.lower() != "counts"
-            or channel.sample_rate != 1 or len(resp.response_stages) != 4):
+    if (sens is None or sens.input_units != expected or sens.output_units.lower() != "counts"
+            or channel.sample_rate != 1 or len(resp.response_stages) != stages):
         raise ValueError("Unexpected response units/rate/stages")
     h, f = resp.get_evalresp_response(t_samp=1., nfft=NPTS, output="DEF")
     if not np.array_equal(f, np.fft.rfftfreq(NPTS, 1.)):

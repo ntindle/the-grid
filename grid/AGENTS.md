@@ -68,3 +68,8 @@
   frequency bands and model-arrival annotations before inspecting amplitudes;
   retain every supported block and the co-occurring magnetic context.
   Theoretical phase predictions are not observed picks or a quiet null.
+- Cross-site response comparisons require exact channel-specific units,
+  orientation and stage contracts. Normalize calibrated units explicitly;
+  native-label skew gates each pair, not unrelated channels. Polynomial
+  pressure response requires declared valid support; keep raw points
+  even when physical conversion is unqualified.

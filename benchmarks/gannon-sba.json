@@ -1,0 +1,106 @@
+{
+  "window_utc": [
+    "2024-05-10T16:00:00Z",
+    "2024-05-10T19:00:00Z"
+  ],
+  "products": [
+    {
+      "seed_id": "IU.SBA.00.LHZ",
+      "waveform": {
+        "filename": "IU.SBA.00.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=00&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 26112,
+        "sha256": "58a3cf373720d8384037f1fc65472180bc4b776b3cde548c4a0bfd806fc8e575"
+      },
+      "response": {
+        "filename": "IU.SBA.00.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=00&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "d239d785326821779ec85fce324c628649577f90b2c36c6b35f7047ce867d30f"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.10.LHZ",
+      "waveform": {
+        "filename": "IU.SBA.10.LHZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=10&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 26624,
+        "sha256": "7f151651c773bb05de3517b91c8808bc38b30cdac2b137b26bff15d0d5ca3874"
+      },
+      "response": {
+        "filename": "IU.SBA.10.LHZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=10&cha=LHZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "3b81f20f0e1ffd89a03130a3636f43c35b30eea8f4b6dd96abc5d780d90a58a1"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.40.LF1",
+      "waveform": {
+        "filename": "IU.SBA.40.LF1.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=40&cha=LF1&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 13312,
+        "sha256": "e732fa27c1619d1d6e96c8a26daba6e38ac78a500a497644abc1df04d7d3e92f"
+      },
+      "response": {
+        "filename": "IU.SBA.40.LF1.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=40&cha=LF1&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "6b9311edefe1cd8e425fc0cd6a45f83da737edca337bf79de365c50e0337119f"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.40.LF2",
+      "waveform": {
+        "filename": "IU.SBA.40.LF2.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=40&cha=LF2&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 12288,
+        "sha256": "64647e38ed9b145694f7ff29d8cd31e9da2b1eae066e1bf9184d320c02b1b3fb"
+      },
+      "response": {
+        "filename": "IU.SBA.40.LF2.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=40&cha=LF2&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "95ad665fc4aeab45aa869d373a13c5ec0e6187008caae004f6c3ff91bcb1c04f"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.40.LFZ",
+      "waveform": {
+        "filename": "IU.SBA.40.LFZ.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=40&cha=LFZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 12288,
+        "sha256": "44169de509e7c9407c2f1cfcafb68522b23b33d8ed7147b395f98c6f68fd628c"
+      },
+      "response": {
+        "filename": "IU.SBA.40.LFZ.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=40&cha=LFZ&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "a163bbcb6390d53f4fcc6782b1a1f3e13d16ba5229dcdcae5734b09cafa3761e"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.30.LDO",
+      "waveform": {
+        "filename": "IU.SBA.30.LDO.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=30&cha=LDO&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 9728,
+        "sha256": "7792675e6534db5c3048c5c0a552c4ca7fc29923dd8a3b623c6c65794e8f053b"
+      },
+      "response": {
+        "filename": "IU.SBA.30.LDO.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=30&cha=LDO&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "f745753450d312fc2a3946816de56c328618f0932da138d621e7f287a8b2a139"
+      }
+    },
+    {
+      "seed_id": "IU.SBA.31.LDO",
+      "waveform": {
+        "filename": "IU.SBA.31.LDO.mseed",
+        "url": "https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=SBA&loc=31&cha=LDO&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00",
+        "bytes": 13824,
+        "sha256": "09037d93a6d73371db3811bbdbfdbc94faabaa1e1b42e7f73f52a56378c85225"
+      },
+      "response": {
+        "filename": "IU.SBA.31.LDO.xml",
+        "url": "https://service.earthscope.org/fdsnws/station/1/query?net=IU&sta=SBA&loc=31&cha=LDO&starttime=2024-05-10T16%3A00%3A00&endtime=2024-05-10T19%3A00%3A00&level=response&format=xml",
+        "channel_sha256": "c542346f2614475a9d1aa41a65394db545c06e219206988c52ce585d83ab607a"
+      }
+    }
+  ]
+}
