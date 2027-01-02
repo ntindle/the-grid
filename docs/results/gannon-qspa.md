@@ -90,3 +90,7 @@ stations must precede physical attribution and full-search calibration.
 A subsequent [overlapping earthquake comparison](chiapas-qspa.md) applies
 the same storm-band estimator and a separate fixed body-wave band to
 both windows, retaining the magnetic disturbance as context.
+
+The [two-site Antarctic comparison](gannon-antarctic.md) extends
+the frozen estimator to Scott Base, where the two co-located verticals
+have opposite signed long-period waveforms but agreement in the body band.

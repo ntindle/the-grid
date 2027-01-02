@@ -72,7 +72,7 @@ Earth and atmosphere,NCAR Research Data Archive,candidate
 Earth and atmosphere,INTERMAGNET,candidate
 Earth and atmosphere,SuperMAG,candidate
 Earth and atmosphere,World Data Center Kyoto,candidate
-Earth and atmosphere,EarthScope FDSN,verified QSPA eight-channel waveform and full response replay for storm and earthquake; co-located magnetic and seismic attribution challenge
+Earth and atmosphere,EarthScope FDSN,verified QSPA and SBA native waveform response replay for storm; QSPA earthquake comparison; distinct sites share IU archive
 Earth and atmosphere,IGETS,candidate
 Earth and atmosphere,GRACE-FO,candidate
 Earth and atmosphere,Argo,candidate
@@ -137,3 +137,4 @@ Geomagnetic,GFZ definitive Kp WDC,verified 2022 fixed-width archive; coarse cont
 Geomagnetic,Kyoto provisional Dst,verified October 2022 hourly table; coarse context
 Atmosphere,NOAA NCEI ASOS DSI-6406 Page 2,verified regional pressure replay
 Atmosphere,AWI Neumayer III January 2022 PANGAEA 947093,integrated native-minute pressure in six-day Tonga catalog
+Geomagnetic,INGV Talos Dome TLD,1 s storm field measurements described in DOI 10.1029/2025JA035031; raw coverage not verified
